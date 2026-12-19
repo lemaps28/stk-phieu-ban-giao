@@ -1,0 +1,3273 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Giải Pháp AI Cho Giáo Dục (Trường Học &amp; Trung Tâm) — STK Tech</title>
+  <meta name="description" content="Trang bị bộ công cụ AI bản quyền (Gemini, NotebookLM, ChatGPT, Canva, Gamma, Kahoot) kèm Bộ Skill và hướng dẫn tiếng Việt cho trường học và trung tâm đào tạo. Đầy đủ Báo giá, Hợp đồng và Hóa đơn GTGT từ Công ty TNHH Công Nghệ STK.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- avoid-ai-design-ignore: T1 (official live stktech.ai font-home Inter) -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --brand: #2563EB;
+      --brand-end: #1D4ED8;
+      --brand-strong: #1E40AF;
+      --brand-light: #DBEAFE;
+      --brand-subtle: #EFF6FF;
+      --ink: #0F172A;
+      --ink-soft: #1E293B;
+      --body: #475569;
+      --muted: #64748B;
+      --ghost: #94A3B8;
+      --bg-main: #FFFFFF;
+      --bg-tint: #F8FAFC;
+      --bg-subtle: #F1F3F5;
+      --line: #E2E8F0;
+      --line-soft: #EEF2F6;
+      --ease: cubic-bezier(.22, 1, .36, 1);
+      --container: 1136px;
+      --shadow-xs: 0 1px 2px rgba(15, 23, 42, 0.07), 0 2px 4px rgba(15, 23, 42, 0.03);
+      --shadow-nav: 0 8px 24px -4px rgba(15, 23, 42, 0.08), 0 2px 6px rgba(15, 23, 42, 0.06);
+      --shadow-float: 0 14px 32px -8px rgba(15, 23, 42, 0.14), 0 4px 10px -2px rgba(15, 23, 42, 0.06);
+      --shadow-dropdown: 0 24px 32px -4px rgba(15, 23, 42, 0.08), 0 8px 16px -2px rgba(15, 23, 42, 0.12);
+    }
+
+    html { scroll-behavior: smooth; }
+    body {
+      /* avoid-ai-design-ignore: T1 (official live stktech.ai font-home Inter) */
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg-main);
+      color: var(--ink);
+      font-size: 16px;
+      line-height: 1.56;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    img { max-width: 100%; display: block; }
+    a { color: inherit; }
+    button { font-family: inherit; }
+    :focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; }
+
+    .container {
+      width: 100%;
+      max-width: var(--container);
+      margin: 0 auto;
+    }
+
+    /* ==========================================================================
+       HEADER — CLONE 100% TỪ LIVE https://stktech.ai/
+       ========================================================================== */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      padding: 16px 16px 0;
+      pointer-events: none;
+    }
+    .site-nav {
+      pointer-events: auto;
+      position: relative;
+      max-width: 1136px;
+      margin: 0 auto;
+      height: 64px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-radius: 9999px;
+      border: 1px solid rgba(255, 255, 255, 0.85);
+      background: rgba(255, 255, 255, 0.84);
+      box-shadow: var(--shadow-xs);
+      padding: 0 7px 0 23px;
+      transition: height 0.3s var(--ease), background-color 0.3s var(--ease), border-color 0.3s var(--ease), box-shadow 0.3s var(--ease);
+    }
+    .site-header.is-scrolled .site-nav {
+      height: 56px;
+      background: rgba(255, 255, 255, 0.96);
+      border-color: var(--line);
+      box-shadow: var(--shadow-nav);
+    }
+    .site-logo {
+      position: relative;
+      display: block;
+      width: 147.94px;
+      height: 40px;
+      flex-shrink: 0;
+      overflow: hidden;
+      border-radius: 4px;
+      transform-origin: left center;
+      transition: transform 0.3s var(--ease);
+    }
+    .site-header.is-scrolled .site-logo { transform: scale(0.86); }
+    .site-logo img {
+      position: absolute;
+      top: -59.93%;
+      left: -13.82%;
+      height: 229.78%;
+      width: 124.25%;
+      max-width: none;
+      pointer-events: none;
+    }
+    .nav-menu {
+      list-style: none;
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      position: absolute;
+      left: 50%;
+      transform: translateX(-50%);
+    }
+    .nav-link, .nav-dropdown-trigger {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 15.5px;
+      font-weight: 500;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+      text-decoration: none;
+      background: transparent;
+      border: none;
+      cursor: pointer;
+      padding: 4px 0;
+      transition: color 0.2s ease;
+    }
+    .nav-link::after, .nav-dropdown-trigger::after {
+      content: "";
+      position: absolute;
+      left: 50%;
+      bottom: -2px;
+      width: 0;
+      height: 2px;
+      background: var(--brand);
+      transform: translateX(-50%);
+      transition: width 0.22s var(--ease);
+    }
+    .nav-link:hover, .nav-dropdown-trigger:hover, .nav-dropdown.is-open .nav-dropdown-trigger { color: var(--brand); }
+    .nav-link:hover::after, .nav-dropdown-trigger:hover::after, .nav-dropdown.is-open .nav-dropdown-trigger::after { width: 100%; }
+    .nav-dropdown { position: relative; }
+    .nav-dropdown-trigger svg { transition: transform 0.22s var(--ease); }
+    .nav-dropdown.is-open .nav-dropdown-trigger svg { transform: rotate(180deg); }
+    .nav-dropdown-panel {
+      position: absolute;
+      top: calc(100% + 16px);
+      left: 50%;
+      transform: translateX(-50%) translateY(6px);
+      width: max-content;
+      min-width: 340px;
+      max-width: calc(100vw - 32px);
+      background: #FFFFFF;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 8px;
+      box-shadow: var(--shadow-dropdown);
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s var(--ease), visibility 0.2s;
+    }
+    .nav-dropdown.is-open .nav-dropdown-panel {
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+      transform: translateX(-50%) translateY(0);
+    }
+    .nav-dropdown-panel ul { list-style: none; display: flex; flex-direction: column; gap: 2px; }
+    .nav-dropdown-panel a {
+      display: block;
+      padding: 10px 16px;
+      border-radius: 10px;
+      font-size: 14.5px;
+      font-weight: 600;
+      color: var(--ink);
+      text-decoration: none;
+    }
+    .nav-dropdown-panel a:hover { background: var(--bg-subtle); color: var(--brand); }
+
+    .header-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      height: 50px;
+      padding: 12px 20px 12px 24px;
+      border-radius: 9999px;
+      background: var(--ink);
+      color: #FFFFFF;
+      font-size: 15.5px;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      text-decoration: none;
+      transition: background-color 0.2s ease, height 0.3s var(--ease);
+    }
+    .site-header.is-scrolled .header-cta { height: 42px; padding: 8px 18px 8px 20px; font-size: 14.5px; }
+    .header-cta:hover { background: var(--ink-soft); }
+    .header-cta svg { transition: transform 0.2s var(--ease); }
+    .header-cta:hover svg { transform: translate(2px, -2px); }
+
+    .mobile-menu-btn {
+      display: none;
+      width: 42px;
+      height: 42px;
+      border-radius: 9999px;
+      border: 1px solid var(--line);
+      background: #FFFFFF;
+      color: var(--ink);
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+    .mobile-drawer {
+      display: none;
+      pointer-events: auto;
+      max-width: 1136px;
+      margin: 10px auto 0;
+      background: #FFFFFF;
+      border: 1px solid #CBD5E1;
+      border-radius: 14px;
+      padding: 16px;
+    }
+    .mobile-drawer.is-open { display: block; }
+    .mobile-drawer ul { list-style: none; display: flex; flex-direction: column; gap: 6px; }
+    .mobile-drawer a {
+      display: block;
+      padding: 10px 14px;
+      border-radius: 10px;
+      font-size: 15px;
+      font-weight: 600;
+      text-decoration: none;
+      color: var(--ink);
+    }
+
+    /* ==========================================================================
+       SHARED BUTTONS & SECTION TYPOGRAPHY
+       ========================================================================== */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      height: 50px;
+      padding: 0 26px;
+      border-radius: 9999px;
+      font-size: 15.5px;
+      font-weight: 600;
+      letter-spacing: -0.015em;
+      text-decoration: none;
+      border: 1px solid transparent;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease;
+    }
+    .btn--primary {
+      background: linear-gradient(180deg, #2563EB 60%, #1D4ED8 100%);
+      color: #FFFFFF;
+    }
+    .btn--primary:hover { background: linear-gradient(180deg, #1D4ED8 0%, #1E40AF 100%); }
+    .btn--outline {
+      background: #FFFFFF;
+      color: var(--ink);
+      border-color: #CBD5E1;
+    }
+    .btn--outline:hover { border-color: var(--ink); background: var(--bg-tint); }
+    .btn--white {
+      background: #FFFFFF;
+      color: var(--ink);
+    }
+    .btn--white:hover { background: #F1F5F9; }
+    .btn--sm { height: 42px; padding: 0 18px; font-size: 14px; }
+
+    .sec { padding: 88px 16px; }
+    .sec--white { background: #FFFFFF; }
+    .sec--tint {
+      background: var(--bg-tint);
+      border-top: 1px solid var(--line-soft);
+      border-bottom: 1px solid var(--line-soft);
+    }
+    .sec-head { max-width: 700px; margin-bottom: 44px; }
+    .sec-head--center { margin-left: auto; margin-right: auto; text-align: center; }
+    .sec-eyebrow {
+      display: block;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--brand);
+      margin-bottom: 10px;
+      letter-spacing: -0.01em;
+    }
+    .sec-title {
+      font-size: clamp(30px, 3.4vw, 42px);
+      font-weight: 800;
+      line-height: 1.14;
+      letter-spacing: -0.035em;
+      color: var(--ink);
+      margin-bottom: 14px;
+      text-wrap: balance;
+    }
+    .sec-desc {
+      font-size: 16px;
+      color: var(--body);
+      line-height: 1.62;
+    }
+
+    /* ==========================================================================
+       SECTION 1 — HERO LỰC MẠNH (BASE.VN) + DẢI LOGO MÀU THẬT (UPTECH HUB)
+       ========================================================================== */
+    .hero {
+      padding: 34px 16px 26px;
+      background: linear-gradient(180deg, #F7FAFF 0%, #FFFFFF 76%);
+    }
+    .hero-base-grid {
+      display: grid;
+      grid-template-columns: 44% 56%;
+      gap: 40px;
+      align-items: center;
+      margin-bottom: 44px;
+    }
+    .hero-h1 {
+      font-size: clamp(32px, 3.45vw, 46px);
+      font-weight: 800;
+      line-height: 1.24;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+      margin-bottom: 24px;
+    }
+    .hero-accent {
+      position: relative;
+      display: inline-block;
+      color: var(--brand);
+      padding-bottom: 10px;
+    }
+    .hero-underline {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: -3px;
+      width: 100%;
+      height: 11px;
+      pointer-events: none;
+    }
+    .hero-sub {
+      font-size: 16.5px;
+      line-height: 1.62;
+      color: var(--body);
+      margin-bottom: 28px;
+      max-width: 470px;
+    }
+    .hero-sub strong { color: var(--ink); font-weight: 600; }
+    .hero-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .hero-actions .btn { padding: 0 20px; font-size: 14.8px; }
+
+    /* Clean Editorial Hero Visual Slider (GPU Horizontal Track, 3.4s Frame-Locked) */
+    .hero-stage {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .hero-slider {
+      position: relative;
+      border-radius: 26px;
+      overflow: hidden;
+      background: #0F172A;
+      aspect-ratio: 4 / 3;
+      border: 1px solid var(--line);
+    }
+    .hero-slider-track {
+      display: flex;
+      width: 400%;
+      height: 100%;
+      will-change: transform;
+      transition: transform 0.62s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .hero-slide {
+      position: relative;
+      flex: 0 0 25%;
+      width: 25%;
+      height: 100%;
+      overflow: hidden;
+    }
+    .hero-slide > img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 16%;
+      display: block;
+    }
+    .hero-slide-shade {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(15, 23, 42, 0) 46%, rgba(15, 23, 42, 0.86) 100%);
+      pointer-events: none;
+    }
+    .hero-slide-caption {
+      position: absolute;
+      left: 20px;
+      right: 112px;
+      bottom: 18px;
+      z-index: 2;
+      color: #FFFFFF;
+    }
+    .hero-slide-copy {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      min-width: 0;
+    }
+    .hero-slide-tools {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      width: fit-content;
+      background: rgba(15, 23, 42, 0.72);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      padding: 4px 10px 4px 6px;
+      border-radius: 9999px;
+      font-size: 12px;
+      font-weight: 600;
+      color: #F8FAFC;
+    }
+    .hero-slide-tools img {
+      width: 18px;
+      height: 18px;
+      border-radius: 5px;
+      background: #FFFFFF;
+      padding: 1.5px;
+      object-fit: contain;
+    }
+    .hero-slide-copy h2 {
+      font-size: 19px;
+      font-weight: 700;
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+      color: #FFFFFF;
+    }
+    .hero-slide-copy p {
+      font-size: 13.2px;
+      line-height: 1.45;
+      color: #E2E8F0;
+      max-width: 440px;
+    }
+    .hero-slide-nav {
+      position: absolute;
+      right: 18px;
+      bottom: 18px;
+      z-index: 4;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .hero-nav-btn {
+      width: 36px;
+      height: 36px;
+      border-radius: 9999px;
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      background: rgba(15, 23, 42, 0.58);
+      color: #FFFFFF;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: background-color 0.2s ease, border-color 0.2s ease;
+    }
+    .hero-nav-btn:hover {
+      background: var(--brand);
+      border-color: var(--brand);
+    }
+
+    .hero-underline path {
+      stroke-dasharray: 380;
+      stroke-dashoffset: 380;
+      animation: draw-underline 0.85s var(--ease) 0.35s forwards;
+    }
+    @keyframes draw-underline {
+      to { stroke-dashoffset: 0; }
+    }
+    .hero-anim {
+      opacity: 0;
+      transform: translateY(18px);
+      animation: hero-enter 0.7s var(--ease) forwards;
+    }
+    .hero-anim--d1 { animation-delay: 0.08s; }
+    .hero-anim--d2 { animation-delay: 0.16s; }
+    .hero-anim--d3 { animation-delay: 0.24s; }
+    @keyframes hero-enter {
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Single Seamless Circular Horizontal Logo Marquee right at bottom of Above-the-Fold */
+    .logo-marquee-wrap {
+      position: relative;
+      overflow: hidden;
+      padding: 10px 0 6px;
+      mask-image: linear-gradient(90deg, transparent 0%, #000 3.5%, #000 96.5%, transparent 100%);
+      -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 3.5%, #000 96.5%, transparent 100%);
+    }
+    .logo-marquee-track {
+      display: flex;
+      width: max-content;
+      will-change: transform;
+      /* avoid-ai-design-ignore: M9 (user-requested circular horizontal logo marquee) */
+      animation: stk-marquee 36s linear infinite;
+    }
+    .logo-marquee-group {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding-right: 14px;
+      flex-shrink: 0;
+    }
+    .logo-marquee-wrap:hover .logo-marquee-track { animation-play-state: paused; }
+    /* avoid-ai-design-ignore: M9 */
+    @keyframes stk-marquee {
+      0% { transform: translate3d(0, 0, 0); }
+      100% { transform: translate3d(-50%, 0, 0); }
+    }
+    .marquee-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 11px;
+      height: 52px;
+      padding: 0 20px;
+      background: #FFFFFF;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      font-size: 14.4px;
+      font-weight: 600;
+      color: var(--ink);
+      white-space: nowrap;
+      transition: border-color 0.22s var(--ease), background-color 0.22s var(--ease), color 0.22s var(--ease);
+    }
+    .marquee-pill:hover {
+      border-color: #93C5FD;
+      background: var(--brand-subtle);
+      color: var(--brand-strong);
+    }
+    .marquee-pill img {
+      width: 24px;
+      height: 24px;
+      border-radius: 6px;
+      object-fit: contain;
+      flex-shrink: 0;
+      transition: transform 0.22s var(--ease);
+    }
+    .marquee-pill:hover img {
+      transform: scale(1.1);
+    }
+
+    /* Scroll Reveal & Interactive Transitions */
+    .js-reveal .reveal {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 0.65s var(--ease), transform 0.65s var(--ease);
+    }
+    .js-reveal .reveal.is-in {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .reveal-delay-1 { transition-delay: 0.08s; }
+    .reveal-delay-2 { transition-delay: 0.16s; }
+    .reveal-delay-3 { transition-delay: 0.24s; }
+    .reveal-delay-4 { transition-delay: 0.32s; }
+
+    .btn svg { transition: transform 0.22s var(--ease); }
+    .btn:hover svg { transform: translateX(3px); }
+
+    .manus-left-inner {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      transition: opacity 0.28s var(--ease), transform 0.28s var(--ease);
+    }
+    .manus-left-inner.is-switching {
+      opacity: 0;
+      transform: translateY(10px);
+    }
+    .hub-card {
+      background: #FFFFFF;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 14px 15px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-height: 78px;
+      transition: border-color 0.2s var(--ease), background-color 0.2s var(--ease);
+    }
+    .hub-card:hover {
+      border-color: #93C5FD;
+      background: #FAFCFF;
+    }
+    .hub-icon {
+      flex: 0 0 42px;
+      height: 42px;
+      border-radius: 10px;
+      background: var(--bg-tint);
+      border: 1px solid var(--line-soft);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 7px;
+    }
+    .hub-icon img {
+      width: 24px;
+      height: 24px;
+      border-radius: 5px;
+      object-fit: contain;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .hero-anim { animation-duration: 0.45s; }
+      .logo-marquee-track { animation-duration: 36s; }
+    }
+
+    /* ==========================================================================
+       SECTION 2 — 3-COLUMN BALANCED SHOWCASE (355px | 1fr Photo | 235px Slim Tabs)
+       ========================================================================== */
+    #viec-giao-vien {
+      padding-top: 48px;
+    }
+    #viec-giao-vien .container {
+      max-width: 1240px;
+    }
+    #viec-giao-vien .sec-head {
+      max-width: 820px;
+      margin-bottom: 36px;
+    }
+    #viec-giao-vien .sec-title {
+      font-size: clamp(24px, 2.5vw, 32px);
+      letter-spacing: -0.025em;
+    }
+    .txt-brand {
+      color: var(--brand);
+    }
+    .manus-showcase {
+      display: grid;
+      grid-template-columns: 355px minmax(0, 1fr) 235px;
+      gap: 32px;
+      align-items: center;
+    }
+    .manus-left {
+      display: flex;
+      flex-direction: column;
+    }
+    .manus-left-tools {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .manus-tool-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12.6px;
+      font-weight: 600;
+      color: var(--ink);
+      background: #FFFFFF;
+      border: 1px solid var(--line);
+      padding: 5px 11px 5px 8px;
+      border-radius: 9999px;
+    }
+    .manus-tool-chip img {
+      width: 17px;
+      height: 17px;
+      border-radius: 4px;
+      object-fit: contain;
+    }
+    .manus-left-title {
+      font-size: 23px;
+      font-weight: 800;
+      line-height: 1.26;
+      letter-spacing: -0.022em;
+      color: var(--ink);
+    }
+    .manus-how {
+      background: #F2F7FF;
+      border: 1px solid #D6E6FF;
+      border-radius: 12px;
+      padding: 12px 14px;
+      font-size: 14.5px;
+      line-height: 1.52;
+      color: var(--ink-soft);
+    }
+    .manus-how strong {
+      display: block;
+      font-size: 11.2px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--brand);
+      margin-bottom: 3px;
+    }
+    .manus-points {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+    }
+    .manus-points li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 14.5px;
+      line-height: 1.52;
+      color: var(--body);
+    }
+    .manus-points li b {
+      color: var(--brand-strong);
+      font-weight: 600;
+    }
+    .manus-check {
+      flex: 0 0 21px;
+      height: 21px;
+      margin-top: 2px;
+      border-radius: 9999px;
+      background: var(--brand-subtle);
+      color: var(--brand);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* Clean Uncluttered Center Photo Track with Subtle Cinematic Cut Settle */
+    .manus-center {
+      position: relative;
+      border-radius: 24px;
+      overflow: hidden;
+      aspect-ratio: 4 / 3;
+      background: #EEF2F6;
+      border: 1px solid var(--line);
+    }
+    .manus-track {
+      display: flex;
+      width: 400%;
+      height: 100%;
+      will-change: transform;
+      transition: transform 0.48s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .manus-slide {
+      flex: 0 0 25%;
+      width: 25%;
+      height: 100%;
+      overflow: hidden;
+    }
+    .manus-slide img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transform: scale(1.05);
+      transition: transform 0.85s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .manus-slide.is-active img {
+      transform: scale(1);
+    }
+
+    /* Cinematic Editorial Film-Reel Column (Zero logos, zero boxes, pure typographic roll) */
+    .manus-right {
+      position: relative;
+      height: 224px;
+      overflow: hidden;
+      padding-left: 18px;
+      mask-image: linear-gradient(180deg, transparent 0%, #000 22%, #000 78%, transparent 100%);
+      -webkit-mask-image: linear-gradient(180deg, transparent 0%, #000 22%, #000 78%, transparent 100%);
+    }
+    .manus-reel-focus {
+      position: absolute;
+      left: 0;
+      top: 50%;
+      width: 3px;
+      height: 28px;
+      margin-top: -14px;
+      border-radius: 9999px;
+      background: var(--brand);
+      pointer-events: none;
+    }
+    .manus-reel-track {
+      display: flex;
+      flex-direction: column;
+      will-change: transform;
+      transition: transform 0.46s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .manus-tab {
+      height: 52px;
+      display: flex;
+      align-items: center;
+      background: transparent;
+      border: none;
+      padding: 0;
+      text-align: left;
+      cursor: pointer;
+      font-family: inherit;
+      font-size: 18px;
+      font-weight: 700;
+      line-height: 1.2;
+      letter-spacing: -0.022em;
+      color: var(--ink);
+      white-space: nowrap;
+      transform-origin: left center;
+      opacity: 0.22;
+      transform: scale(0.88);
+      transition: opacity 0.45s cubic-bezier(0.22, 1, 0.36, 1), transform 0.45s cubic-bezier(0.22, 1, 0.36, 1), color 0.3s ease;
+    }
+    .manus-tab.is-near {
+      opacity: 0.44;
+      transform: scale(0.93);
+    }
+    .manus-tab:hover {
+      opacity: 0.78;
+    }
+    .manus-tab.is-active {
+      opacity: 1;
+      color: var(--brand-strong);
+      transform: scale(1);
+    }
+
+    /* ==========================================================================
+       SECTION 3 — DANH MỤC 16 CÔNG CỤ CHI TIẾT TÍNH NĂNG + 3 NHÓM SKILL
+       ========================================================================== */
+    #cong-cu .sec-head {
+      margin-bottom: 26px;
+    }
+    /* Section 3 — Editorial Ruled Split Head (Hallmark §4 / Linear-Attio) + Architectural Underline Tabs */
+    .congcu-header {
+      display: grid;
+      grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+      gap: 40px;
+      align-items: end;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--line);
+    }
+    .congcu-header .sec-title {
+      font-size: clamp(28px, 2.75vw, 38px);
+      line-height: 1.2;
+      letter-spacing: -0.028em;
+      margin: 0;
+    }
+    .congcu-header .sec-desc {
+      margin: 0;
+      font-size: 15.2px;
+      line-height: 1.6;
+      color: var(--body);
+      max-width: none;
+    }
+    .hub-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      border-bottom: 1px solid var(--line);
+      margin-bottom: 28px;
+      flex-wrap: wrap;
+    }
+    .hub-tabs {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      flex-wrap: wrap;
+      margin-bottom: -1px;
+    }
+    .hub-tab {
+      position: relative;
+      height: 52px;
+      padding: 0 2px;
+      border: none;
+      border-bottom: 2px solid transparent;
+      background: transparent;
+      color: var(--muted);
+      font-size: 14.5px;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      white-space: nowrap;
+      transition: color 0.18s ease, border-color 0.18s ease;
+    }
+    .hub-tab:hover:not(.is-active) {
+      color: var(--ink);
+    }
+    .hub-tab.is-active {
+      color: var(--ink);
+      border-bottom-color: var(--brand);
+    }
+    .hub-bar-meta {
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--muted);
+      padding: 8px 0;
+    }
+
+    /* Section 3 — Kết hợp 3 thẻ chuẩn Trang Minh Bạch STK Tech + Lưới 4x4 16 phần mềm Uptech */
+    .edu-panel {
+      display: none;
+      margin-bottom: 24px;
+    }
+    .edu-panel.is-active {
+      display: block;
+    }
+    .dept-grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+      align-items: stretch;
+    }
+    .dept-card {
+      background: #FFFFFF;
+      color: var(--body);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      transition: border-color 0.2s var(--ease);
+    }
+    .dept-card:hover {
+      border-color: #93C5FD;
+    }
+    .dept-card--featured {
+      background: #F7FAFF;
+      border: 1.5px solid var(--brand);
+    }
+    .dept-card-head {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 9px;
+    }
+    .dept-tag {
+      display: inline-flex;
+      align-items: center;
+      padding: 4px 11px;
+      border-radius: 9999px;
+      font-size: 12px;
+      font-weight: 600;
+      background: var(--brand-subtle);
+      color: var(--brand-strong);
+      border: 1px solid var(--brand-light);
+    }
+    .dept-tag--solid {
+      background: var(--brand);
+      border-color: var(--brand);
+      color: #FFFFFF;
+    }
+    .dept-card-title {
+      margin: 0;
+      font-size: 18.5px;
+      font-weight: 700;
+      line-height: 1.32;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+    }
+    .dept-logos {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding: 13px 0;
+      border-top: 1px solid var(--line-soft);
+      border-bottom: 1px solid var(--line-soft);
+    }
+    .dept-logo-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 5px 10px 5px 7px;
+      border-radius: 10px;
+      background: var(--bg-tint);
+      border: 1px solid var(--line);
+      font-size: 12.6px;
+      font-weight: 600;
+      color: var(--ink-soft);
+    }
+    .dept-card--featured .dept-logo-chip {
+      background: #FFFFFF;
+    }
+    .dept-logo-chip img {
+      width: 21px;
+      height: 21px;
+      object-fit: contain;
+      flex-shrink: 0;
+    }
+    .dept-benefits {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      flex: 1 1 auto;
+    }
+    .dept-benefits li {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      font-size: 13.8px;
+      line-height: 1.52;
+      color: var(--body);
+    }
+    .dept-benefits li strong {
+      color: var(--ink);
+      font-weight: 600;
+    }
+    .dept-benefits svg {
+      width: 17px;
+      height: 17px;
+      color: var(--brand);
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+    .dept-card-foot {
+      margin-top: auto;
+      padding-top: 6px;
+    }
+    .dept-card-foot .btn {
+      width: 100%;
+    }
+    .hub-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+    }
+    .hub-card h3 { font-size: 14.2px; font-weight: 700; color: var(--ink); line-height: 1.25; }
+    .hub-card p { font-size: 12.4px; color: var(--body); margin-top: 2px; line-height: 1.35; }
+    .hub-flex-note {
+      font-size: 13.6px;
+      color: var(--muted);
+      margin-bottom: 44px;
+    }
+
+    /* Khối hỗ trợ đi kèm — Integrated 2-Column Split 40/60 + Architectural Hairline Bento Matrix 2×2 + Full-Span Footer */
+    .support-bento-wrap {
+      margin-top: 8px;
+      padding-top: 56px;
+      border-top: 1px solid var(--line);
+    }
+    .sup-arch-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 0.38fr) minmax(0, 0.62fr);
+      gap: 36px;
+      align-items: stretch;
+    }
+    /* Cột trái (38%): Tiêu đề + Lead + Ảnh dọc 3:4 thật cân khít chiều cao ma trận bên phải */
+    .sup-photo-col {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .sup-photo-col h3 {
+      font-size: clamp(23px, 2.05vw, 27.5px);
+      font-weight: 800;
+      line-height: 1.24;
+      letter-spacing: -0.025em;
+      color: #0F172A;
+      margin: 0;
+      text-wrap: balance;
+    }
+    .sup-photo-col h3 .txt-brand {
+      display: block;
+      text-wrap: balance;
+    }
+    .sup-head-desc {
+      font-size: 14.2px;
+      line-height: 1.56;
+      color: #475569;
+      margin: 0 0 2px;
+      text-wrap: pretty;
+    }
+    .sup-photo-frame {
+      position: relative;
+      flex: 1 1 0;
+      min-height: 430px;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid #E2E8F0;
+      background: #F8FAFC;
+    }
+    .sup-photo-frame img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 32%;
+      display: block;
+      transition: transform 0.6s cubic-bezier(0.23, 1, 0.32, 1);
+    }
+    @media (hover: hover) and (pointer: fine) {
+      .sup-photo-frame:hover img {
+        transform: scale(1.024);
+      }
+    }
+    .sup-photo-cap {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      font-size: 12.6px;
+      line-height: 1.45;
+      color: #64748B;
+      padding-top: 2px;
+      min-height: 38px;
+    }
+    .sup-photo-cap svg {
+      color: #2563EB;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+    #sup-photo-cap-text {
+      transition: opacity 140ms cubic-bezier(0.23, 1, 0.32, 1);
+    }
+    #sup-photo-cap-text.is-fading {
+      opacity: 0;
+    }
+    /* Cột phải (62%): Khung chia đường biên 1px Architectural Hairline Bento Matrix 2×2 + Ô 5 gộp đáy */
+    .sup-matrix {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      grid-template-rows: minmax(0, 1fr) minmax(0, 1fr) auto;
+      gap: 1px;
+      background: #E2E8F0;
+      border: 1px solid #E2E8F0;
+      border-radius: 18px;
+      overflow: hidden;
+      height: 100%;
+    }
+    .sup-cell {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      padding: 24px 24px 22px;
+      background: #FFFFFF;
+      transition: background-color 180ms cubic-bezier(0.23, 1, 0.32, 1);
+    }
+    .sup-cell::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 2px;
+      background: #2563EB;
+      transform-origin: left center;
+      transform: scaleX(0);
+      transition: transform 220ms cubic-bezier(0.23, 1, 0.32, 1);
+      pointer-events: none;
+    }
+    .sup-cell:focus-visible {
+      outline: 2px solid #2563EB;
+      outline-offset: -2px;
+      z-index: 2;
+    }
+    .sup-cell:focus-visible::before {
+      transform: scaleX(1);
+    }
+    .sup-cell-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 2px;
+    }
+    .sup-cell-role {
+      font-size: 12px;
+      font-weight: 600;
+      line-height: 1.3;
+      color: #2563EB;
+    }
+    .sup-cell-ico {
+      width: 18px;
+      height: 18px;
+      color: #2563EB;
+      flex-shrink: 0;
+      transition: transform 180ms cubic-bezier(0.23, 1, 0.32, 1), color 180ms ease;
+    }
+    .sup-cell h4 {
+      font-size: 16px;
+      font-weight: 700;
+      line-height: 1.34;
+      color: #0F172A;
+      margin: 0;
+      text-wrap: balance;
+    }
+    .sup-cell p {
+      font-size: 13.6px;
+      line-height: 1.55;
+      color: #475569;
+      margin: 0;
+      text-wrap: pretty;
+    }
+    /* Ô 4: Điểm neo tương phản tối #0F172A chuẩn Figma STKTech-website */
+    .sup-cell--dark {
+      background: #0F172A;
+      color: #FFFFFF;
+    }
+    .sup-cell--dark::before {
+      background: #60A5FA;
+    }
+    .sup-dark-badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 3px 10px;
+      border-radius: 9999px;
+      background: rgba(37, 99, 235, 0.28);
+      border: 1px solid rgba(147, 197, 253, 0.35);
+      color: #93C5FD;
+      font-size: 11.5px;
+      font-weight: 600;
+      line-height: 1.3;
+    }
+    .sup-cell--dark .sup-cell-ico {
+      color: #60A5FA;
+    }
+    .sup-cell--dark h4 {
+      color: #FFFFFF;
+    }
+    .sup-dark-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      margin: 2px 0 0;
+      padding: 0;
+    }
+    .sup-dark-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      font-size: 13.2px;
+      line-height: 1.48;
+      color: #E2E8F0;
+    }
+    .sup-dark-list li svg {
+      width: 14px;
+      height: 14px;
+      color: #60A5FA;
+      flex-shrink: 0;
+      margin-top: 3px;
+    }
+    .support-badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 3px 10px;
+      border-radius: 9999px;
+      font-size: 11.5px;
+      font-weight: 600;
+      background: #EFF6FF;
+      color: #1E40AF;
+      border: 1px solid #DBEAFE;
+      white-space: nowrap;
+    }
+    .support-badge--custom {
+      background: #FFFFFF;
+      color: #1E40AF;
+      border-color: #BFDBFE;
+    }
+    /* Ô 5: Dải ngang gộp 2 cột khóa đáy khung ma trận (#F2F7FF) */
+    .sup-cell--custom {
+      grid-column: 1 / -1;
+      background: #F2F7FF;
+      padding: 20px 24px;
+      flex-direction: row;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+    .sup-custom-copy {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 6px;
+      min-width: 0;
+    }
+    .sup-cell--custom h4 {
+      font-size: 15.8px;
+      font-weight: 700;
+      color: #0F172A;
+      margin: 0;
+      line-height: 1.34;
+    }
+    .sup-cell--custom p {
+      font-size: 13.4px;
+      line-height: 1.54;
+      color: #475569;
+      margin: 0;
+      text-wrap: pretty;
+    }
+    .sup-custom-action {
+      flex-shrink: 0;
+    }
+    .sup-custom-action .btn {
+      height: 44px;
+      padding: 0 20px;
+      border-radius: 9999px;
+      transition: background-color 180ms cubic-bezier(0.23, 1, 0.32, 1), transform 140ms cubic-bezier(0.23, 1, 0.32, 1);
+    }
+    .sup-custom-action .btn svg {
+      transition: transform 180ms cubic-bezier(0.23, 1, 0.32, 1);
+    }
+    .sup-custom-action .btn:active {
+      transform: scale(0.97);
+    }
+    @media (hover: hover) and (pointer: fine) {
+      .sup-cell:hover {
+        background: #F8FBFF;
+      }
+      .sup-cell:hover::before {
+        transform: scaleX(1);
+      }
+      .sup-cell:hover .sup-cell-ico {
+        transform: translate(1px, -1px);
+      }
+      .sup-cell--dark:hover {
+        background: #152238;
+      }
+      .sup-cell--custom:hover {
+        background: #EBF3FF;
+      }
+      .sup-custom-action .btn:hover svg {
+        transform: translate(2px, -2px);
+      }
+    }
+    /* Staggered Scroll Entrance phi tuyến tính chuẩn emil-design-eng */
+    .js-reveal .support-bento-wrap .sup-photo-frame img {
+      transform: scale(1.04);
+    }
+    .js-reveal .support-bento-wrap.is-in .sup-photo-frame img {
+      transform: scale(1);
+    }
+    @media (hover: hover) and (pointer: fine) {
+      .js-reveal .support-bento-wrap.is-in .sup-photo-frame:hover img {
+        transform: scale(1.024);
+      }
+    }
+    .js-reveal .support-bento-wrap .sup-stagger {
+      opacity: 0;
+      transform: translateY(10px);
+      transition: opacity 380ms cubic-bezier(0.23, 1, 0.32, 1), transform 380ms cubic-bezier(0.23, 1, 0.32, 1), background-color 180ms cubic-bezier(0.23, 1, 0.32, 1);
+    }
+    .js-reveal .support-bento-wrap.is-in .sup-stagger {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .js-reveal .support-bento-wrap.is-in .sup-stagger-1 { transition-delay: 0ms, 0ms, 0ms; }
+    .js-reveal .support-bento-wrap.is-in .sup-stagger-2 { transition-delay: 45ms, 45ms, 0ms; }
+    .js-reveal .support-bento-wrap.is-in .sup-stagger-3 { transition-delay: 85ms, 85ms, 0ms; }
+    .js-reveal .support-bento-wrap.is-in .sup-stagger-4 { transition-delay: 120ms, 120ms, 0ms; }
+    .js-reveal .support-bento-wrap.is-in .sup-stagger-5 { transition-delay: 150ms, 150ms, 0ms; }
+    @media (prefers-reduced-motion: reduce) {
+      .js-reveal .support-bento-wrap .sup-photo-frame img,
+      .js-reveal .support-bento-wrap.is-in .sup-photo-frame img,
+      .js-reveal .support-bento-wrap.is-in .sup-photo-frame:hover img {
+        transform: none;
+        transition: opacity 0.2s ease;
+      }
+      .js-reveal .support-bento-wrap .sup-stagger,
+      .js-reveal .support-bento-wrap.is-in .sup-stagger {
+        transform: none;
+        transition: opacity 0.2s ease;
+        transition-delay: 0ms;
+      }
+      .sup-cell::before,
+      .sup-cell-ico,
+      .sup-custom-action .btn,
+      .sup-custom-action .btn svg,
+      #sup-photo-cap-text {
+        transition: opacity 0.2s ease;
+      }
+    }
+
+    /* ==========================================================================
+       SECTION 4 — BẢNG SO SÁNH 3 MÔ HÌNH CÓ CỘT TÔ NỔI (UPTECH MANUS)
+       ========================================================================== */
+    .matrix-wrap {
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      overflow-x: auto;
+      background: #FFFFFF;
+      margin-bottom: 28px;
+    }
+    .matrix-table {
+      width: 100%;
+      min-width: 760px;
+      border-collapse: collapse;
+      font-size: 14.5px;
+    }
+    .matrix-table th, .matrix-table td {
+      text-align: left;
+      padding: 18px 22px;
+      border-bottom: 1px solid var(--line-soft);
+      vertical-align: middle;
+    }
+    .matrix-table tr:last-child td { border-bottom: none; }
+    .matrix-table thead th {
+      background: var(--bg-tint);
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--ink);
+      border-bottom: 1px solid var(--line);
+    }
+    .matrix-table th.is-hl, .matrix-table td.is-hl {
+      background: #F3F8FF;
+    }
+    .matrix-table thead th.is-hl {
+      background: #EAF2FF;
+      color: var(--brand-strong);
+    }
+    .hl-pill {
+      display: inline-block;
+      font-size: 11.5px;
+      font-weight: 700;
+      background: var(--brand);
+      color: #FFFFFF;
+      padding: 2px 9px;
+      border-radius: 9999px;
+      margin-left: 6px;
+      vertical-align: middle;
+    }
+    .matrix-criteria { font-weight: 600; color: var(--ink); width: 25%; }
+    .matrix-yes { color: var(--brand-strong); font-weight: 600; }
+
+    .compare-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      border-radius: 20px;
+      overflow: hidden;
+      border: 1px solid var(--line);
+    }
+    .compare-box { padding: 26px 28px; }
+    .compare-box--risk { background: var(--bg-tint); }
+    .compare-box--stk { background: var(--ink); color: #FFFFFF; }
+    .compare-box h3 { font-size: 16.5px; font-weight: 700; margin-bottom: 12px; }
+    .compare-box--risk h3 { color: #B91C1C; }
+    .compare-box ul { list-style: none; display: flex; flex-direction: column; gap: 9px; font-size: 14px; }
+    .compare-box li { display: flex; align-items: flex-start; gap: 9px; line-height: 1.48; }
+    .compare-box--risk ul { color: var(--body); }
+    .compare-box--stk ul { color: #CBD5E1; }
+
+    /* ==========================================================================
+       SECTION 5 — CHỨNG TỪ THẬT + STATS BAR NAVY XANH SÂU (BASE.VN)
+       ========================================================================== */
+    .docs-layout {
+      display: grid;
+      grid-template-columns: 360px 1fr;
+      gap: 26px;
+      align-items: stretch;
+    }
+    .docs-left { display: flex; flex-direction: column; gap: 10px; }
+    .doc-tab {
+      width: 100%;
+      text-align: left;
+      padding: 15px 18px;
+      border-radius: 14px;
+      border: 1px solid var(--line);
+      background: #FFFFFF;
+      cursor: pointer;
+    }
+    .doc-tab.is-active { background: var(--brand-subtle); border-color: var(--brand); }
+    .doc-tab strong { display: block; font-size: 14.8px; color: var(--ink); margin-bottom: 3px; }
+    .doc-tab.is-active strong { color: var(--brand-strong); }
+    .doc-tab span { display: block; font-size: 12.8px; color: var(--body); line-height: 1.45; }
+
+    .entity-card {
+      margin-top: auto;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 15px;
+      background: #FFFFFF;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .entity-row { display: flex; align-items: center; gap: 12px; }
+    .entity-qr { width: 62px; height: 62px; border: 1px solid var(--line); border-radius: 8px; padding: 3px; object-fit: contain; flex-shrink: 0; }
+    .entity-meta { font-size: 12.6px; color: var(--body); line-height: 1.5; }
+    .entity-meta strong { color: var(--ink); }
+    .entity-btns { display: flex; gap: 8px; }
+    .mini-btn {
+      flex: 1;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 8px 12px;
+      border-radius: 9999px;
+      border: 1px solid var(--line);
+      background: var(--bg-tint);
+      color: var(--ink);
+      font-size: 12.5px;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .mini-btn:hover { border-color: var(--brand); color: var(--brand); background: var(--brand-subtle); }
+
+    .doc-stage {
+      background: #FFFFFF;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .doc-subtabs { display: flex; gap: 6px; flex-wrap: wrap; }
+    .doc-subtab {
+      padding: 6px 12px;
+      border-radius: 9999px;
+      border: 1px solid var(--line);
+      background: var(--bg-tint);
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--body);
+      cursor: pointer;
+    }
+    .doc-subtab.is-active { background: var(--brand); border-color: var(--brand); color: #FFFFFF; }
+    .doc-preview {
+      position: relative;
+      height: 400px;
+      background: var(--bg-tint);
+      border: 1px solid var(--line-soft);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      cursor: zoom-in;
+    }
+    .doc-preview img { max-height: 100%; width: auto; object-fit: contain; padding: 10px; }
+    .doc-hint {
+      position: absolute;
+      right: 12px;
+      bottom: 12px;
+      background: rgba(15, 23, 42, 0.86);
+      color: #FFFFFF;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 9999px;
+    }
+
+    /* Base.vn Deep Navy Stats Bar with Circular Orbits + Horizontal Sheen */
+    .base-stats {
+      position: relative;
+      overflow: hidden;
+      margin-top: 40px;
+      border-radius: 26px;
+      background: linear-gradient(112deg, #071642 0%, #0D2772 52%, #143AA6 100%);
+      color: #FFFFFF;
+      padding: 34px 38px;
+      display: grid;
+      grid-template-columns: 1fr repeat(4, auto) auto;
+      gap: 26px;
+      align-items: center;
+    }
+    .base-stats > * { position: relative; z-index: 2; }
+    .stats-orbit-bg {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      z-index: 1;
+      overflow: hidden;
+    }
+    .stats-ring {
+      position: absolute;
+      border-radius: 50%;
+      border: 1px solid rgba(147, 197, 253, 0.22);
+    }
+    .stats-ring--1 {
+      width: 280px;
+      height: 280px;
+      right: -70px;
+      top: -110px;
+      animation: spin-cw 22s linear infinite;
+    }
+    .stats-ring--1::after {
+      content: "";
+      position: absolute;
+      top: -4px;
+      left: 50%;
+      width: 8px;
+      height: 8px;
+      margin-left: -4px;
+      border-radius: 50%;
+      background: #93C5FD;
+    }
+    .stats-ring--2 {
+      width: 190px;
+      height: 190px;
+      right: -25px;
+      top: -65px;
+      border-style: dashed;
+      border-color: rgba(191, 219, 254, 0.24);
+      animation: spin-ccw 30s linear infinite;
+    }
+    .stats-ring--2::after {
+      content: "";
+      position: absolute;
+      bottom: -3px;
+      left: 50%;
+      width: 6px;
+      height: 6px;
+      margin-left: -3px;
+      border-radius: 50%;
+      background: #FFFFFF;
+    }
+    .stats-sheen {
+      position: absolute;
+      top: -30%;
+      bottom: -30%;
+      width: 180px;
+      left: -240px;
+      background: linear-gradient(90deg, transparent 0%, rgba(255, 255, 255, 0.09) 50%, transparent 100%);
+      transform: skewX(-22deg);
+      animation: sheen-sweep 6.5s ease-in-out infinite;
+    }
+    @keyframes spin-cw {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes spin-ccw {
+      from { transform: rotate(360deg); }
+      to { transform: rotate(0deg); }
+    }
+    @keyframes sheen-sweep {
+      0%, 62% { transform: translateX(0) skewX(-22deg); }
+      100% { transform: translateX(1500px) skewX(-22deg); }
+    }
+    .base-stats-title {
+      font-size: 18px;
+      font-weight: 700;
+      line-height: 1.3;
+    }
+    .base-stat {
+      border-left: 1px solid rgba(255, 255, 255, 0.16);
+      padding-left: 22px;
+    }
+    .base-stat strong {
+      display: block;
+      font-size: 30px;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      color: #7BB4FF;
+      font-variant-numeric: tabular-nums;
+      line-height: 1.1;
+    }
+    .base-stat span {
+      display: block;
+      font-size: 12.5px;
+      color: #DBEAFE;
+      margin-top: 4px;
+      white-space: nowrap;
+    }
+
+    /* ==========================================================================
+       SECTION 6 — QUY TRÌNH 4 BƯỚC (FIGMA 128:5173 CÂN KHÍT ĐÁY 2 CỘT)
+       ========================================================================== */
+    .process-split {
+      display: grid;
+      grid-template-columns: 48% 48%;
+      justify-content: space-between;
+      gap: 40px;
+      align-items: start;
+    }
+    .office-img {
+      margin-top: 22px;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      aspect-ratio: 16 / 9;
+    }
+    .office-img img { width: 100%; height: 100%; object-fit: cover; }
+    .feedback-row {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 14px;
+    }
+    .fb-btn {
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      overflow: hidden;
+      height: 104px;
+      padding: 0;
+      background: #FFFFFF;
+      cursor: zoom-in;
+    }
+    .fb-btn img { width: 100%; height: 100%; object-fit: cover; object-position: top; }
+    .fb-btn:hover { border-color: var(--brand); }
+
+    .steps-caption { font-size: 14px; font-weight: 700; color: var(--ink); margin-bottom: 16px; }
+    .step-card {
+      background: var(--bg-tint);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 17px 20px;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      transition: border-color 0.22s var(--ease), background-color 0.22s var(--ease), transform 0.22s var(--ease);
+    }
+    .step-card:hover {
+      border-color: #93C5FD;
+      background: #FFFFFF;
+      transform: translateX(4px);
+    }
+    .step-icon {
+      flex: 0 0 40px;
+      height: 40px;
+      border-radius: 9px;
+      background: var(--brand);
+      color: #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .step-card h3 { font-size: 15.5px; font-weight: 700; color: var(--ink); margin-bottom: 3px; }
+    .step-card p { font-size: 13.8px; color: var(--body); line-height: 1.48; }
+    .step-line {
+      position: relative;
+      width: 2px;
+      height: 18px;
+      border-left: 1.5px dashed #93C5FD;
+      margin-left: 39px;
+      overflow: hidden;
+    }
+    .step-line::after {
+      content: "";
+      position: absolute;
+      left: -2px;
+      top: -6px;
+      width: 4px;
+      height: 6px;
+      border-radius: 9999px;
+      background: var(--brand);
+      animation: step-flow 2.1s ease-in-out infinite;
+    }
+    @keyframes step-flow {
+      0% { transform: translateY(0); opacity: 0; }
+      25% { opacity: 1; }
+      80% { opacity: 1; }
+      100% { transform: translateY(24px); opacity: 0; }
+    }
+    .process-foot {
+      margin-top: 22px;
+      padding-top: 18px;
+      border-top: 1px solid var(--line);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      font-size: 14.5px;
+      font-weight: 500;
+      color: var(--ink-soft);
+    }
+
+    /* ==========================================================================
+       SECTION 7 — FAQ ĐƯỜNG KẺ MẢNH + FORM TƯ VẤN B2B 4 Ô
+       ========================================================================== */
+    .faq-wrap {
+      max-width: 820px;
+      margin: 0 auto 72px;
+      border-top: 1px solid var(--line);
+    }
+    .faq-row { border-bottom: 1px solid var(--line); }
+    .faq-btn {
+      width: 100%;
+      background: transparent;
+      border: none;
+      padding: 20px 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      text-align: left;
+      font-size: 16px;
+      font-weight: 600;
+      color: var(--ink);
+      cursor: pointer;
+    }
+    .faq-btn svg { flex-shrink: 0; color: var(--brand); transition: transform 0.2s var(--ease); }
+    .faq-row.is-open .faq-btn svg { transform: rotate(180deg); }
+    .faq-ans {
+      display: none;
+      padding: 0 0 20px;
+      font-size: 14.8px;
+      color: var(--body);
+      line-height: 1.65;
+    }
+    .faq-row.is-open .faq-ans { display: block; }
+
+    .consult-box {
+      background: #FFFFFF;
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      padding: 40px;
+      display: grid;
+      grid-template-columns: 44% 1fr;
+      gap: 44px;
+      align-items: start;
+    }
+    .zalo-strip {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      padding: 14px;
+      border-radius: 14px;
+      background: var(--bg-tint);
+      border: 1px solid var(--line);
+      margin: 20px 0;
+    }
+    .zalo-strip img { width: 76px; height: 76px; object-fit: contain; border-radius: 8px; flex-shrink: 0; }
+    .zalo-strip strong { display: block; font-size: 15px; color: var(--ink); margin-bottom: 2px; }
+    .zalo-strip span { display: block; font-size: 13px; color: var(--body); margin-bottom: 8px; }
+    .direct-meta { list-style: none; display: flex; flex-direction: column; gap: 8px; font-size: 14px; color: var(--body); }
+    .direct-meta strong { color: var(--ink); }
+    .direct-meta a { color: var(--brand); font-weight: 600; text-decoration: none; }
+
+    .form-panel {
+      background: var(--bg-tint);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 30px;
+    }
+    .form-panel h3 { font-size: 20px; font-weight: 700; color: var(--ink); margin-bottom: 18px; }
+    .form-stack { display: flex; flex-direction: column; gap: 14px; }
+    .field label { display: block; font-size: 13.5px; font-weight: 600; color: var(--ink); margin-bottom: 6px; }
+    .field input, .field textarea {
+      width: 100%;
+      font-family: inherit;
+      font-size: 14.5px;
+      color: var(--ink);
+      background: #FFFFFF;
+      border: 1px solid #CBD5E1;
+      border-radius: 10px;
+      padding: 11px 14px;
+    }
+    .field input:focus, .field textarea:focus {
+      outline: none;
+      border-color: var(--brand);
+      box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.14);
+    }
+    .field textarea { min-height: 88px; resize: vertical; }
+    .form-foot { margin-top: 10px; text-align: center; font-size: 12.8px; color: var(--muted); }
+    .form-ok {
+      display: none;
+      margin-top: 14px;
+      padding: 12px 14px;
+      border-radius: 10px;
+      background: #ECFDF5;
+      border: 1px solid #86EFAC;
+      color: #166534;
+      font-size: 13.8px;
+    }
+    .form-ok.is-shown { display: block; }
+
+    /* ==========================================================================
+       FOOTER — CLONE 100% TỪ LIVE https://stktech.ai/
+       ========================================================================== */
+    .site-footer {
+      border-top: 1px solid var(--line);
+      background: linear-gradient(180deg, #FFFFFF 0%, #E0FBFF 100%);
+      color: var(--ink);
+      padding: 80px 16px;
+    }
+    .footer-inner { max-width: 1136px; margin: 0 auto; display: flex; flex-direction: column; gap: 40px; }
+    .footer-row-1 { display: grid; grid-template-columns: 539px 1fr; }
+    .footer-brand { max-width: 320px; display: flex; flex-direction: column; gap: 20px; }
+    .footer-brand img { height: 40px; width: auto; align-self: flex-start; }
+    .footer-brand p { font-size: 14px; line-height: 1.58; letter-spacing: -0.01em; color: var(--ink); }
+    .footer-cols-right { display: grid; grid-template-columns: 307px 250px; gap: 40px; }
+    .footer-col h3 { font-size: 16px; font-weight: 600; letter-spacing: -0.02em; color: var(--ink); }
+    .footer-plain-list, .footer-link-list {
+      list-style: none;
+      margin-top: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      font-size: 14px;
+      line-height: 1.5;
+    }
+    .footer-link-list { gap: 8px; }
+    .footer-link-list a { display: inline-block; min-height: 24px; text-decoration: none; }
+    .footer-link-list a:hover { color: var(--brand); text-decoration: underline; }
+    .footer-row-2 {
+      border-top: 1px solid var(--line);
+      padding-top: 40px;
+      display: grid;
+      grid-template-columns: 384px 1fr auto;
+      align-items: start;
+    }
+    .footer-social-list { margin-top: 14px; display: flex; gap: 12px; flex-wrap: wrap; }
+    .social-btn {
+      width: 48px;
+      height: 48px;
+      border-radius: 9999px;
+      background: #FFFFFF;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: var(--shadow-xs);
+    }
+    .social-btn img { width: 24px; height: 24px; object-fit: contain; }
+    .footer-support-list { list-style: none; margin-top: 12px; display: flex; flex-direction: column; gap: 8px; font-size: 14px; }
+    .footer-support-list a { text-decoration: none; }
+    .footer-support-list a:hover { color: var(--brand); text-decoration: underline; }
+    .footer-certs { margin-top: 14px; display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+    .footer-certs img { height: 36px; width: auto; }
+
+    /* Lightbox */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background: rgba(15, 23, 42, 0.84);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+    .lightbox.is-open { display: flex; }
+    .lightbox-box {
+      max-width: 960px;
+      max-height: 90vh;
+      background: #FFFFFF;
+      border-radius: 14px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .lightbox-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+    .lightbox-title { font-size: 14.5px; font-weight: 700; }
+    .lightbox-close { width: 34px; height: 34px; border-radius: 9999px; border: 1px solid var(--line); background: var(--bg-tint); font-size: 18px; cursor: pointer; }
+    .lightbox-img { max-height: calc(90vh - 86px); width: auto; max-width: 100%; object-fit: contain; }
+
+    @media (max-width: 1080px) {
+      .manus-showcase { grid-template-columns: 1fr; gap: 24px; }
+      .dept-grid-3 { grid-template-columns: 1fr; }
+      .manus-right { height: auto; overflow: visible; padding-left: 0; mask-image: none; -webkit-mask-image: none; }
+      .manus-reel-focus { display: none; }
+      .manus-reel-track { flex-direction: row; flex-wrap: wrap; gap: 8px; transform: none !important; }
+      .manus-tab { height: auto; font-size: 14.5px; padding: 8px 12px; border-radius: 9999px; border: 1px solid var(--line); opacity: 0.7; transform: none !important; }
+      .manus-tab.is-active { opacity: 1; background: var(--brand-subtle); border-color: var(--brand); }
+      .base-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .base-stats-title { grid-column: 1 / -1; }
+      .footer-row-1 { grid-template-columns: 1fr; gap: 36px; }
+      .footer-cols-right { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .footer-row-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px; }
+    }
+    @media (max-width: 960px) {
+      .sup-arch-grid { grid-template-columns: 1fr; gap: 28px; }
+      .sup-photo-frame { flex: none; min-height: 280px; aspect-ratio: 4 / 3; max-height: 380px; }
+    }
+    @media (max-width: 900px) {
+      .nav-menu, .header-cta { display: none; }
+      .mobile-menu-btn { display: inline-flex; }
+      .site-nav { padding: 0 10px 0 18px; }
+      .hero-base-grid, .congcu-header, .compare-2, .docs-layout, .process-split, .consult-box { grid-template-columns: 1fr; gap: 24px; }
+      .hub-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .sec { padding: 60px 16px; }
+      .consult-box { padding: 24px; }
+    }
+    @media (max-width: 640px) {
+      .sup-matrix { grid-template-columns: 1fr; }
+      .sup-cell--custom { flex-direction: column; align-items: flex-start; gap: 16px; }
+      .sup-custom-action { width: 100%; }
+      .sup-custom-action .btn { width: 100%; justify-content: center; }
+    }
+    @media (max-width: 600px) {
+      .hub-grid, .footer-cols-right, .footer-row-2, .base-stats { grid-template-columns: 1fr; }
+      .hero-slide-caption { left: 14px; right: 14px; bottom: 14px; }
+      .hero-slide-copy h2 { font-size: 16.5px; }
+      .hero-slide-copy p { font-size: 12.2px; }
+      .base-stat { border-left: none; padding-left: 0; border-top: 1px solid rgba(255, 255, 255, 0.16); padding-top: 14px; }
+      .doc-preview { height: 300px; }
+    }
+  </style>
+</head>
+<body>
+  <!-- HEADER LIVE CLONE TỪ https://stktech.ai/ -->
+  <header class="site-header" id="site-header">
+    <nav class="site-nav" aria-label="Điều hướng chính STK Tech">
+      <a class="site-logo" href="https://stktech.ai/" aria-label="STK Tech – trang chủ">
+        <img src="assets/stk-tech-logo-header.webp" alt="STK Tech" width="1250" height="625">
+      </a>
+      <ul class="nav-menu">
+        <li><a class="nav-link" href="https://stktech.ai/about-us">Về chúng tôi</a></li>
+        <li class="nav-dropdown" id="nav-services">
+          <button class="nav-dropdown-trigger" type="button" aria-expanded="false" aria-controls="services-panel">
+            Dịch vụ
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <div class="nav-dropdown-panel" id="services-panel">
+            <ul>
+              <li><a href="https://stktech.ai/chatgpt">Hỗ trợ đăng ký - kích hoạt ChatGPT</a></li>
+              <li><a href="https://stktech.ai/product-gemini">Hỗ trợ đăng ký - kích hoạt Google AI / Gemini</a></li>
+              <li><a href="https://stktech.ai/capcut">Hỗ trợ đăng ký - kích hoạt Capcut</a></li>
+              <li><a href="https://stktech.ai/adobe-product">Hỗ trợ đăng ký - kích hoạt Adobe</a></li>
+              <li><a href="https://stktech.ai/product-microsoft-365">Hỗ trợ đăng ký - kích hoạt Microsoft 365</a></li>
+              <li><a href="https://stktech.ai/product-kaspersky">Hỗ trợ đăng ký - kích hoạt Kaspersky</a></li>
+              <li><a href="https://stktech.ai/product-vietmap">Hỗ trợ đăng ký - kích hoạt Vietmap Live Pro</a></li>
+              <li><a href="https://stktech.ai/product-elevenlabs">Hỗ trợ nâng cấp ElevenLabs</a></li>
+            </ul>
+          </div>
+        </li>
+        <li><a class="nav-link" href="https://stktech.ai/blog">Tin Tức</a></li>
+        <li><a class="nav-link" href="https://stktech.ai/bao-gia-doanh-nghiep">Doanh nghiệp</a></li>
+        <li><a class="nav-link" href="https://zalo.me/2440805816125654143" target="_blank" rel="noopener noreferrer">Liên hệ</a></li>
+      </ul>
+      <a class="header-cta" href="#tu-van">
+        Nhận báo giá
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+      </a>
+      <button class="mobile-menu-btn" id="mobile-menu-btn" type="button" aria-label="Mở menu" aria-expanded="false">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+      </button>
+    </nav>
+    <div class="mobile-drawer" id="mobile-drawer">
+      <ul>
+        <li><a href="https://stktech.ai/about-us">Về chúng tôi</a></li>
+        <li><a href="#cong-cu">Công cụ &amp; Skill Giáo dục</a></li>
+        <li><a href="https://stktech.ai/blog">Tin Tức</a></li>
+        <li><a href="https://stktech.ai/bao-gia-doanh-nghiep">Doanh nghiệp</a></li>
+        <li><a href="https://zalo.me/2440805816125654143" target="_blank" rel="noopener noreferrer">Liên hệ Zalo OA</a></li>
+        <li style="margin-top:8px;"><a href="#tu-van" class="btn btn--primary" style="width:100%;">Nhận báo giá</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <!-- ======================================================================
+         SECTION 1 — HERO LỰC MẠNH (BASE.VN) + DẢI LOGO MÀU THẬT (UPTECH HUB)
+         ====================================================================== -->
+    <section class="hero" id="ho-tro-giao-vien">
+      <div class="container">
+        <div class="hero-base-grid">
+          <div>
+            <h1 class="hero-h1 hero-anim">
+              Đồng hành<br>
+              chuyển đổi số cùng<br>
+              <span class="hero-accent">đội ngũ giáo viên
+                <svg class="hero-underline" viewBox="0 0 360 14" fill="none" preserveAspectRatio="none" aria-hidden="true">
+                  <path d="M4 10.5C95 3.5 262 2.5 356 9.5" stroke="#93C5FD" stroke-width="4.5" stroke-linecap="round"/>
+                </svg>
+              </span>
+            </h1>
+            <p class="hero-sub hero-anim hero-anim--d1">Trang bị trọn bộ <strong>Gemini, NotebookLM, ChatGPT, Canva, Gamma, Kahoot</strong> kèm <strong>Bộ Skill và hướng dẫn tiếng Việt</strong> giúp thầy cô soạn giáo án, note SGK, tạo slide và ra đề nhanh hơn mỗi ngày.</p>
+            <div class="hero-actions hero-anim hero-anim--d2">
+              <a class="btn btn--primary" href="#viec-giao-vien">
+                Xem AI hỗ trợ từng việc
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </a>
+              <a class="btn btn--outline" href="#tu-van">Báo giá theo số lượng</a>
+            </div>
+          </div>
+
+          <div class="hero-stage" id="hero-stage">
+            <div class="hero-slider" aria-roledescription="carousel" aria-label="4 đầu việc AI hỗ trợ giáo viên">
+              <div class="hero-slider-track" id="hero-slider-track">
+                <article class="hero-slide" data-slide="0">
+                  <img src="assets/edu-hero-v3.jpg" alt="Giáo viên sử dụng Gemini và ChatGPT soạn giáo án và kế hoạch bài dạy" loading="eager" decoding="sync" fetchpriority="high">
+                  <div class="hero-slide-shade" aria-hidden="true"></div>
+                  <div class="hero-slide-caption">
+                    <div class="hero-slide-copy">
+                      <span class="hero-slide-tools">
+                        <img src="assets/logos/gemini.png" alt="Gemini">
+                        <img src="assets/logo-chatgpt.webp" alt="ChatGPT">
+                        Gemini &amp; ChatGPT kèm Bộ Skill
+                      </span>
+                      <h2>Soạn giáo án &amp; Kế hoạch bài dạy</h2>
+                      <p>Lên nhanh mục tiêu bài học, tiến trình tiết dạy và phiếu bài tập theo từng môn, xuất thẳng ra Word hoặc Docs.</p>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="hero-slide" data-slide="1">
+                  <img src="assets/edu-real-notebook.jpg" alt="Giáo viên tra cứu sách giáo khoa và nạp file PDF vào NotebookLM để note bài chuẩn nguồn" loading="eager" decoding="sync">
+                  <div class="hero-slide-shade" aria-hidden="true"></div>
+                  <div class="hero-slide-caption">
+                    <div class="hero-slide-copy">
+                      <span class="hero-slide-tools">
+                        <img src="assets/logos/notebooklm.png" alt="NotebookLM">
+                        NotebookLM từ nguồn PDF gốc
+                      </span>
+                      <h2>Note bài trích dẫn đúng từng trang SGK</h2>
+                      <p>Nạp trực tiếp file PDF sách giáo khoa và đề cương trường để tóm tắt chuẩn kiến thức, kèm bản nghe ôn thi.</p>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="hero-slide" data-slide="2">
+                  <img src="assets/edu-real-slide.jpg" alt="Giáo viên trình chiếu slide khoa học và tranh minh họa trực quan trên lớp" loading="eager" decoding="sync">
+                  <div class="hero-slide-shade" aria-hidden="true"></div>
+                  <div class="hero-slide-caption">
+                    <div class="hero-slide-copy">
+                      <span class="hero-slide-tools">
+                        <img src="assets/logos/canva.png" alt="Canva Pro">
+                        <img src="assets/logos/gamma.png" alt="Gamma AI">
+                        Canva Pro, Gamma &amp; CapCut
+                      </span>
+                      <h2>Tạo hình ảnh, Slide &amp; Video bài giảng</h2>
+                      <p>Chuyển dàn ý giáo án thành bộ slide sạch chữ, tranh minh họa trực quan và video giảng dạy ngắn gọn.</p>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="hero-slide" data-slide="3">
+                  <img src="assets/edu-real-quiz.jpg" alt="Lớp học tương tác trắc nghiệm sinh động với Kahoot và Wordwall" loading="eager" decoding="sync">
+                  <div class="hero-slide-shade" aria-hidden="true"></div>
+                  <div class="hero-slide-caption">
+                    <div class="hero-slide-copy">
+                      <span class="hero-slide-tools">
+                        <img src="assets/logos/kahoot.png" alt="Kahoot">
+                        <img src="assets/logos/wordwall.png" alt="Wordwall">
+                        Kahoot, Wordwall &amp; Quizlet
+                      </span>
+                      <h2>Lập ma trận đề &amp; Trò chơi tương tác lớp</h2>
+                      <p>Tạo đề kiểm tra phân hóa 4 mức độ kèm đáp án và chuyển nhanh câu hỏi thành mini-game chơi ngay trên lớp.</p>
+                    </div>
+                  </div>
+                </article>
+              </div>
+
+              <div class="hero-slide-nav">
+                <button class="hero-nav-btn" id="hero-prev-btn" type="button" aria-label="Slide trước"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m15 18-6-6 6-6"/></svg></button>
+                <button class="hero-nav-btn" id="hero-next-btn" type="button" aria-label="Slide tiếp theo"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m9 18 6-6-6-6"/></svg></button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Dải Logo hãng chính thức chạy ngang vòng tròn vô tận (tạm dừng khi rê chuột) -->
+        <div class="logo-marquee-wrap hero-anim hero-anim--d3" aria-label="Các công cụ AI và giảng dạy bản quyền STK Tech cung cấp">
+          <div class="logo-marquee-track">
+            <div class="logo-marquee-group">
+              <span class="marquee-pill"><img src="assets/logos/gemini.png" alt="Google Gemini">Google AI (Gemini)</span>
+              <span class="marquee-pill"><img src="assets/logos/notebooklm.png" alt="NotebookLM">NotebookLM</span>
+              <span class="marquee-pill"><img src="assets/logo-chatgpt.webp" alt="ChatGPT">ChatGPT</span>
+              <span class="marquee-pill"><img src="assets/logos/claude.png" alt="Claude AI">Claude AI</span>
+              <span class="marquee-pill"><img src="assets/logos/copilot.png" alt="Microsoft Copilot">Microsoft Copilot</span>
+              <span class="marquee-pill"><img src="assets/logos/canva.png" alt="Canva Pro">Canva Pro</span>
+              <span class="marquee-pill"><img src="assets/logos/gamma.png" alt="Gamma AI">Gamma AI</span>
+              <span class="marquee-pill"><img src="assets/logos/kahoot.png" alt="Kahoot">Kahoot</span>
+              <span class="marquee-pill"><img src="assets/logos/wordwall.png" alt="Wordwall">Wordwall</span>
+              <span class="marquee-pill"><img src="assets/logos/quizlet.png" alt="Quizlet">Quizlet</span>
+              <span class="marquee-pill"><img src="assets/logo-m365.webp" alt="Microsoft 365">Microsoft 365</span>
+              <span class="marquee-pill"><img src="assets/logos/zoom-icon.svg" alt="Zoom">Zoom</span>
+              <span class="marquee-pill"><img src="assets/logo-capcut.webp" alt="CapCut">CapCut</span>
+              <span class="marquee-pill"><img src="assets/logo-adobe.webp" alt="Adobe">Adobe</span>
+              <span class="marquee-pill"><img src="assets/logos/elevenlabs.svg" alt="ElevenLabs">ElevenLabs</span>
+              <span class="marquee-pill"><img src="assets/logos/notion.png" alt="Notion">Notion</span>
+              <span class="marquee-pill"><img src="assets/logos/duolingo.png" alt="Duolingo">Duolingo</span>
+            </div>
+            <div class="logo-marquee-group" aria-hidden="true">
+              <span class="marquee-pill"><img src="assets/logos/gemini.png" alt="">Google AI (Gemini)</span>
+              <span class="marquee-pill"><img src="assets/logos/notebooklm.png" alt="">NotebookLM</span>
+              <span class="marquee-pill"><img src="assets/logo-chatgpt.webp" alt="">ChatGPT</span>
+              <span class="marquee-pill"><img src="assets/logos/claude.png" alt="">Claude AI</span>
+              <span class="marquee-pill"><img src="assets/logos/copilot.png" alt="">Microsoft Copilot</span>
+              <span class="marquee-pill"><img src="assets/logos/canva.png" alt="">Canva Pro</span>
+              <span class="marquee-pill"><img src="assets/logos/gamma.png" alt="">Gamma AI</span>
+              <span class="marquee-pill"><img src="assets/logos/kahoot.png" alt="">Kahoot</span>
+              <span class="marquee-pill"><img src="assets/logos/wordwall.png" alt="">Wordwall</span>
+              <span class="marquee-pill"><img src="assets/logos/quizlet.png" alt="">Quizlet</span>
+              <span class="marquee-pill"><img src="assets/logo-m365.webp" alt="">Microsoft 365</span>
+              <span class="marquee-pill"><img src="assets/logos/zoom-icon.svg" alt="">Zoom</span>
+              <span class="marquee-pill"><img src="assets/logo-capcut.webp" alt="">CapCut</span>
+              <span class="marquee-pill"><img src="assets/logo-adobe.webp" alt="">Adobe</span>
+              <span class="marquee-pill"><img src="assets/logos/elevenlabs.svg" alt="">ElevenLabs</span>
+              <span class="marquee-pill"><img src="assets/logos/notion.png" alt="">Notion</span>
+              <span class="marquee-pill"><img src="assets/logos/duolingo.png" alt="">Duolingo</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SECTION 2 — BỐ CỤC 3 CỘT NỔI BẬT (HỌC TRỰC TIẾP UPTECH MANUS!)
+         ====================================================================== -->
+    <section class="sec sec--white" id="viec-giao-vien">
+      <div class="container">
+        <div class="sec-head sec-head--center reveal">
+          <h2 class="sec-title">Soạn bài gọn, <span class="txt-brand">tiết dạy sinh động</span></h2>
+        </div>
+
+        <div class="manus-showcase reveal reveal-delay-1" id="manus-showcase">
+          <div class="manus-left">
+            <div class="manus-left-inner" id="m-left-inner">
+              <div class="manus-left-tools" id="m-tools"></div>
+              <h3 class="manus-left-title" id="m-title">Soạn giáo án &amp; Kế hoạch bài dạy</h3>
+              <div class="manus-how">
+                <strong>Cách làm</strong>
+                <span id="m-how">Nhập tên bài học, môn dạy và đối tượng học sinh theo mẫu có sẵn của STK.</span>
+              </div>
+              <ul class="manus-points" id="m-points"></ul>
+            </div>
+          </div>
+
+          <div class="manus-center">
+            <div class="manus-track" id="manus-track">
+              <div class="manus-slide"><img src="assets/edu-real-giao-an.jpg" alt="Giáo viên soạn giáo án và kế hoạch bài dạy bằng Gemini và ChatGPT" loading="eager"></div>
+              <div class="manus-slide"><img src="assets/edu-real-notebook.jpg" alt="Giáo viên nạp file PDF sách giáo khoa vào NotebookLM để note bài chuẩn nguồn" loading="eager"></div>
+              <div class="manus-slide"><img src="assets/edu-real-slide.jpg" alt="Giáo viên trình chiếu slide khoa học trực quan trên lớp học hiện đại" loading="eager"></div>
+              <div class="manus-slide"><img src="assets/edu-real-quiz.jpg" alt="Học sinh Việt Nam hào hứng tham gia trò chơi trắc nghiệm tương tác trên lớp" loading="eager"></div>
+            </div>
+          </div>
+
+          <div class="manus-right" id="manus-right" role="tablist" aria-label="4 đầu việc AI hỗ trợ giáo viên">
+            <span class="manus-reel-focus" aria-hidden="true"></span>
+            <div class="manus-reel-track" id="manus-reel-track">
+              <button class="manus-tab is-active" type="button" role="tab" aria-selected="true" data-m="0">Soạn giáo án nhanh</button>
+              <button class="manus-tab is-near" type="button" role="tab" aria-selected="false" data-m="1">Tóm tắt đúng giáo trình</button>
+              <button class="manus-tab" type="button" role="tab" aria-selected="false" data-m="2">Tạo ảnh &amp; Slide</button>
+              <button class="manus-tab" type="button" role="tab" aria-selected="false" data-m="3">Ra đề &amp; Trò chơi</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SECTION 3 — 16 CÔNG CỤ CHI TIẾT TÍNH NĂNG THEO NHÓM + 3 NHÓM SKILL
+         ====================================================================== -->
+    <section class="sec sec--tint" id="cong-cu">
+      <div class="container">
+        <div class="congcu-header reveal">
+          <h2 class="sec-title">Giáo viên và nhà trường<br><span class="txt-brand">cần những phần mềm AI nào?</span></h2>
+          <p class="sec-desc">Xem nhanh từng nhóm từ soạn bài, làm slide đến trò chơi lớp học. Trường cần thêm phần mềm ngoài danh sách cứ gửi tên cho STK Tech.</p>
+        </div>
+
+        <div class="hub-bar reveal reveal-delay-1">
+          <div class="hub-tabs" role="tablist" aria-label="Lọc nhóm phần mềm giáo dục">
+            <button class="hub-tab is-active" type="button" role="tab" aria-selected="true" data-panel="soan-bai">Soạn bài &amp; Đề thi</button>
+            <button class="hub-tab" type="button" role="tab" aria-selected="false" data-panel="slide-video">Slide, Hình ảnh &amp; Video</button>
+            <button class="hub-tab" type="button" role="tab" aria-selected="false" data-panel="lop-hoc">Lớp học, Ngoại ngữ &amp; Kho bài</button>
+          </div>
+          <span class="hub-bar-meta">Chọn lẻ theo số lượng thực tế của trường</span>
+        </div>
+
+        <!-- Tab 1: Soạn bài & Đề thi (3 thẻ chuẩn Trang Minh Bạch STK Tech) -->
+        <div class="edu-panel is-active reveal reveal-delay-2" id="eduPanel-soan-bai" role="tabpanel">
+          <div class="dept-grid-3">
+            <article class="dept-card">
+              <div class="dept-card-head">
+                <span class="dept-tag">Soạn bài &amp; Sách giáo khoa</span>
+                <h3 class="dept-card-title">Soạn giáo án &amp; Trích nguồn SGK</h3>
+              </div>
+              <div class="dept-logos">
+                <span class="dept-logo-chip"><img src="assets/logos/gemini.png" alt="Google Gemini">Google AI (Gemini)</span>
+                <span class="dept-logo-chip"><img src="assets/logos/notebooklm.png" alt="NotebookLM">NotebookLM</span>
+              </div>
+              <ul class="dept-benefits">
+                <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8"/></svg><span>Nạp file PDF sách giáo khoa vào NotebookLM để tóm tắt đúng từng trang, không sai kiến thức.</span></li>
+                <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8"/></svg><span>Lên khung tiết 45 phút, phiếu nhóm A4 và tạo tranh minh họa ngay trên trình duyệt.</span></li>
+                <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8"/></svg><span>Cấp tài khoản riêng cho từng giáo viên, tặng kèm mẫu câu lệnh và hướng dẫn tiếng Việt.</span></li>
+              </ul>
+              <div class="dept-card-foot">
+                <a class="btn btn--outline js-prefill" href="#tu-van" data-note="Cần báo giá tài khoản Google AI (Gemini & NotebookLM) cho giáo viên soạn bài và đọc SGK.">Nhận báo giá <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M6 4.5h5.5V10"/></svg></a>
+              </div>
+            </article>
+
+            <article class="dept-card dept-card--featured">
+              <div class="dept-card-head">
+                <span class="dept-tag dept-tag--solid">Phổ biến nhất</span>
+                <h3 class="dept-card-title">Ra đề kiểm tra &amp; Chấm bài</h3>
+              </div>
+              <div class="dept-logos">
+                <span class="dept-logo-chip"><img src="assets/logo-chatgpt.webp" alt="ChatGPT">ChatGPT</span>
+                <span class="dept-logo-chip"><img src="assets/logos/claude.png" alt="Claude AI">Claude AI</span>
+              </div>
+              <ul class="dept-benefits">
+                <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8"/></svg><span>Ra đề phân hóa từ dễ đến nâng cao, trộn nhiều mã đề tương đương kèm bảng đáp án chi tiết.</span></li>
+                <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8"/></svg><span>Đọc đề cương dài hàng trăm trang, gợi ý nhận xét học sinh và tiêu chí chấm bài tự nhiên.</span></li>
+                <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8"/></svg><span>Gom chung tài khoản toàn trường trên một báo giá dấu đỏ, hợp đồng và hóa đơn GTGT.</span></li>
+              </ul>
+              <div class="dept-card-foot">
+                <a class="btn btn--primary js-prefill" href="#tu-van" data-note="Cần báo giá tài khoản ChatGPT và Claude AI hỗ trợ ra đề, trộn mã đề và soạn bài.">Nhận báo giá <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M6 4.5h5.5V10"/></svg></a>
+              </div>
+            </article>
+
+            <article class="dept-card">
+              <div class="dept-card-head">
+                <span class="dept-tag">Văn phòng &amp; Chủ nhiệm</span>
+                <h3 class="dept-card-title">Soạn thảo &amp; Bảng điểm Office</h3>
+              </div>
+              <div class="dept-logos">
+                <span class="dept-logo-chip"><img src="assets/logos/copilot.png" alt="Microsoft Copilot">Copilot</span>
+                <span class="dept-logo-chip"><img src="assets/logo-m365.webp" alt="Office 365">Office 365</span>
+              </div>
+              <ul class="dept-benefits">
+                <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8"/></svg><span>Làm việc thẳng trên Word, Excel, PowerPoint quen thuộc, thầy cô lớn tuổi không cần học lại.</span></li>
+                <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8"/></svg><span>Đồng bộ giáo án trên OneDrive giữa máy ở nhà và máy chiếu lớp, không lo quên USB hay lỗi font.</span></li>
+                <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8"/></svg><span>Đội ngũ kỹ thuật hỗ trợ cài đặt trên máy trường và đồng hành xuyên suốt thời hạn sử dụng.</span></li>
+              </ul>
+              <div class="dept-card-foot">
+                <a class="btn btn--outline js-prefill" href="#tu-van" data-note="Cần báo giá Microsoft Copilot và Office 365 cho giáo viên và khối hành chính.">Nhận báo giá <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M6 4.5h5.5V10"/></svg></a>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Tab 2: Slide, Hình ảnh & Video -->
+        <div class="edu-panel" id="eduPanel-slide-video" role="tabpanel">
+          <div class="dept-grid-3">
+            <article class="dept-card dept-card--featured">
+              <div class="dept-card-head">
+                <span class="dept-tag dept-tag--solid">Dễ dùng nhất</span>
+                <h3 class="dept-card-title">Thiết kế Slide &amp; Phiếu bài tập</h3>
+              </div>
+              <div class="dept-logos">
+                <span class="dept-logo-chip"><img src="assets/logos/canva.png" alt="Canva Pro">Canva Pro</span>
+                <span class="dept-logo-chip"><img src="assets/logos/gamma.png" alt="Gamma AI">Gamma AI</span>
+              </div>
+              <ul class="dept-benefits">
+                <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8"/></svg><span>Dán dàn ý vào Gamma ra ngay bộ slide sạch chữ, hoặc kéo thả kho mẫu phiếu bài tập trên Canva Pro.</span></li>
+                <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8"/></svg><span>Tách nền ảnh 1 chạm, xuất thẳng PowerPoint chiếu lớp hoặc file PDF khổ A4 in phát.</span></li>
+                <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8"/></svg><span>Không dính watermark, bàn giao kèm cẩm nang thao tác tiếng Việt cho thầy cô mới dùng.</span></li>
+              </ul>
+              <div class="dept-card-foot">
+                <a class="btn btn--primary js-prefill" href="#tu-van" data-note="Cần báo giá Canva Pro và Gamma AI làm slide bài giảng, phiếu bài tập.">Nhận báo giá <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M6 4.5h5.5V10"/></svg></a>
+              </div>
+            </article>
+
+            <article class="dept-card">
+              <div class="dept-card-head">
+                <span class="dept-tag">Video &amp; Đồ họa</span>
+                <h3 class="dept-card-title">Video bài giảng &amp; Ấn phẩm trường</h3>
+              </div>
+              <div class="dept-logos">
+                <span class="dept-logo-chip"><img src="assets/logo-capcut.webp" alt="CapCut">CapCut</span>
+                <span class="dept-logo-chip"><img src="assets/logo-adobe.webp" alt="Adobe">Adobe</span>
+              </div>
+              <ul class="dept-benefits">
+                <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8"/></svg><span>Cắt ghép clip thí nghiệm, bài giảng dự thi và chạy phụ đề tiếng Việt tự động trên CapCut.</span></li>
+                <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8"/></svg><span>Bộ Adobe (Photoshop, Illustrator, Premiere) cho tổ Mỹ thuật, Tin học và truyền thông tuyển sinh.</span></li>
+                <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8"/></svg><span>Chọn lẻ đúng số lượng cho tổ chuyên môn và truyền thông trường, xuất hóa đơn GTGT đầy đủ.</span></li>
+              </ul>
+              <div class="dept-card-foot">
+                <a class="btn btn--outline js-prefill" href="#tu-van" data-note="Cần báo giá CapCut và Adobe cho dựng video bài giảng, truyền thông trường học.">Nhận báo giá <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M6 4.5h5.5V10"/></svg></a>
+              </div>
+            </article>
+
+            <article class="dept-card">
+              <div class="dept-card-head">
+                <span class="dept-tag">Tổ Ngoại ngữ</span>
+                <h3 class="dept-card-title">File nghe Ngoại ngữ giọng bản xứ</h3>
+              </div>
+              <div class="dept-logos">
+                <span class="dept-logo-chip"><img src="assets/logos/elevenlabs.svg" alt="ElevenLabs">ElevenLabs</span>
+              </div>
+              <ul class="dept-benefits">
+                <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8"/></svg><span>Chuyển đoạn hội thoại tiếng Anh, Trung, Nhật, Hàn thành file MP3 phát âm chuẩn ngữ điệu.</span></li>
+                <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8"/></svg><span>Chủ động tạo đề kiểm tra nghe mới hoàn toàn, chỉnh tốc độ chậm 0.85x cho học sinh lớp nhỏ.</span></li>
+                <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8"/></svg><span>Tải trực tiếp file MP3 chèn vào PowerPoint hoặc gửi link cho học sinh luyện nghe tại nhà.</span></li>
+              </ul>
+              <div class="dept-card-foot">
+                <a class="btn btn--outline js-prefill" href="#tu-van" data-note="Cần báo giá tài khoản ElevenLabs tạo file nghe phát âm chuẩn cho tổ Ngoại ngữ.">Nhận báo giá <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M6 4.5h5.5V10"/></svg></a>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Tab 3: Lớp học, Ngoại ngữ & Kho bài -->
+        <div class="edu-panel" id="eduPanel-lop-hoc" role="tabpanel">
+          <div class="dept-grid-3">
+            <article class="dept-card dept-card--featured">
+              <div class="dept-card-head">
+                <span class="dept-tag dept-tag--solid">Khuấy động lớp học</span>
+                <h3 class="dept-card-title">Trò chơi tương tác &amp; Thẻ ôn bài</h3>
+              </div>
+              <div class="dept-logos">
+                <span class="dept-logo-chip"><img src="assets/logos/kahoot.png" alt="Kahoot">Kahoot</span>
+                <span class="dept-logo-chip"><img src="assets/logos/wordwall.png" alt="Wordwall">Wordwall</span>
+                <span class="dept-logo-chip"><img src="assets/logos/quizlet.png" alt="Quizlet">Quizlet</span>
+              </div>
+              <ul class="dept-benefits">
+                <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8"/></svg><span>Thi trắc nghiệm Kahoot cuối giờ tự lọc câu lớp hay sai; Wordwall đổi 1 chạm ra vòng quay &amp; phiếu giấy.</span></li>
+                <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8"/></svg><span>Bộ thẻ Quizlet kèm phát âm giúp học sinh tự ôn từ vựng và công thức ngay trên điện thoại ở nhà.</span></li>
+                <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8"/></svg><span>Cấp tài khoản riêng không giới hạn lượt chơi, kèm hướng dẫn nhập bộ câu hỏi nhanh trong vài phút.</span></li>
+              </ul>
+              <div class="dept-card-foot">
+                <a class="btn btn--primary js-prefill" href="#tu-van" data-note="Cần báo giá tài khoản Kahoot, Wordwall và Quizlet cho lớp học tương tác.">Nhận báo giá <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M6 4.5h5.5V10"/></svg></a>
+              </div>
+            </article>
+
+            <article class="dept-card">
+              <div class="dept-card-head">
+                <span class="dept-tag">Dạy online &amp; Ngoại ngữ</span>
+                <h3 class="dept-card-title">Lớp trực tuyến &amp; Tự luyện ngoại ngữ</h3>
+              </div>
+              <div class="dept-logos">
+                <span class="dept-logo-chip"><img src="assets/logos/zoom-icon.svg" alt="Zoom">Zoom</span>
+                <span class="dept-logo-chip"><img src="assets/logos/duolingo.png" alt="Duolingo">Duolingo &amp; Busuu</span>
+              </div>
+              <ul class="dept-benefits">
+                <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8"/></svg><span>Phòng Zoom dạy phụ đạo và tập huấn liên tục không ngắt sau 40 phút, chia phòng nhóm &amp; ghi hình.</span></li>
+                <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8"/></svg><span>Duolingo, Busuu luyện nghe nói không quảng cáo mỗi ngày, tùy chọn Udemy &amp; Coursera bồi dưỡng GV.</span></li>
+                <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8"/></svg><span>Kèm cẩm nang bảo mật phòng học trực tuyến và hỗ trợ kỹ thuật xuyên suốt năm học.</span></li>
+              </ul>
+              <div class="dept-card-foot">
+                <a class="btn btn--outline js-prefill" href="#tu-van" data-note="Cần báo giá tài khoản Zoom, Duolingo / Busuu cho lớp học trực tuyến và CLB Ngoại ngữ.">Nhận báo giá <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M6 4.5h5.5V10"/></svg></a>
+              </div>
+            </article>
+
+            <article class="dept-card">
+              <div class="dept-card-head">
+                <span class="dept-tag">Quản trị tổ chuyên môn</span>
+                <h3 class="dept-card-title">Kho giáo án &amp; Đề thi dùng chung</h3>
+              </div>
+              <div class="dept-logos">
+                <span class="dept-logo-chip"><img src="assets/logos/notion.png" alt="Notion">Notion</span>
+                <span class="dept-logo-chip"><img src="assets/logo-m365.webp" alt="Office 365">Office 365</span>
+              </div>
+              <ul class="dept-benefits">
+                <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8"/></svg><span>Gom toàn bộ giáo án, slide, ngân hàng đề theo từng khối lớp thay vì để trôi file trên nhóm chat.</span></li>
+                <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8"/></svg><span>Phân quyền rõ ràng để giáo viên mới vào trường tra cứu và dùng lại học liệu chuẩn trong 5 giây.</span></li>
+                <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8"/></svg><span>Thanh toán chuyển khoản VNĐ tập trung về một đầu mối, đầy đủ hợp đồng và hóa đơn GTGT.</span></li>
+              </ul>
+              <div class="dept-card-foot">
+                <a class="btn btn--outline js-prefill" href="#tu-van" data-note="Cần báo giá tài khoản Notion và Office 365 xây kho học liệu chung cho trường.">Nhận báo giá <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M6 4.5h5.5V10"/></svg></a>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <p class="hub-flex-note">Nhà trường có thể chọn lẻ từng phần mềm và số lượng tài khoản thực tế, không bắt buộc mua theo nhóm.</p>
+
+        <div class="support-bento-wrap reveal" id="ho-tro-di-kem">
+          <!-- Integrated 2-Column Split 40/60: Cột trái Tiêu đề + Ảnh dọc 3:4 | Cột phải Architectural Hairline Bento Matrix 2×2 + Ô 5 gộp đáy -->
+          <div class="sup-arch-grid">
+            <div class="sup-photo-col">
+              <h3>Mua tài khoản xong,<br><span class="txt-brand">giáo viên mới có tự dùng được không?</span></h3>
+              <p class="sup-head-desc">STK Tech bàn giao trọn vòng cho cả Ban giám hiệu lẫn giáo viên đứng lớp, từ quản trị tổ bộ môn đến hỗ trợ kỹ thuật trực tiếp.</p>
+              <div class="sup-photo-frame">
+                <img src="assets/edu-school-onboarding.jpg" alt="Buổi hướng dẫn triển khai công cụ AI cho Tổ trưởng chuyên môn và giáo viên nhà trường" loading="lazy" width="864" height="1152">
+              </div>
+              <div class="sup-photo-cap">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                <span id="sup-photo-cap-text">Bàn giao gọn theo danh sách tổ bộ môn, có bảng tổng hợp để văn phòng dễ theo dõi kỳ hạn.</span>
+              </div>
+            </div>
+
+            <div class="sup-matrix" id="sup-matrix">
+              <article class="sup-cell sup-stagger sup-stagger-1" tabindex="0" data-cap="Bàn giao gọn theo danh sách tổ bộ môn, có bảng tổng hợp để văn phòng dễ theo dõi kỳ hạn.">
+                <div class="sup-cell-top">
+                  <span class="sup-cell-role">Ban giám hiệu &amp; Văn phòng</span>
+                  <svg class="sup-cell-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                </div>
+                <h4>Bàn giao theo danh sách bộ môn &amp; theo dõi tập trung</h4>
+                <p>Kích hoạt tài khoản riêng theo danh sách giáo viên của trường kèm bảng bàn giao tổng hợp để văn phòng dễ đối chiếu, gia hạn trên một đầu mối.</p>
+              </article>
+
+              <article class="sup-cell sup-stagger sup-stagger-2" tabindex="0" data-cap="Tài khoản tách biệt từng giáo viên, giữ kín đề kiểm tra và hỗ trợ đổi thiết bị suốt kỳ hạn.">
+                <div class="sup-cell-top">
+                  <span class="sup-cell-role">An toàn học liệu</span>
+                  <svg class="sup-cell-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+                </div>
+                <h4>Bảo toàn giáo án &amp; hỗ trợ khi đổi máy, đổi nhân sự</h4>
+                <p>Tài khoản tách biệt không dùng chung người lạ để giữ kín giáo án, đề kiểm tra; hỗ trợ xử lý nhanh khi thầy cô đổi máy tính hoặc điều chỉnh danh sách.</p>
+              </article>
+
+              <article class="sup-cell sup-stagger sup-stagger-3" tabindex="0" data-cap="Bắt đầu linh hoạt từ 1 tổ chuyên môn trọng điểm, hướng dẫn trực tuyến bước đầu cho Tổ trưởng.">
+                <div class="sup-cell-top">
+                  <span class="sup-cell-role">Tổ chuyên môn</span>
+                  <svg class="sup-cell-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+                </div>
+                <h4>Triển khai gọn từ 1 tổ bộ môn, hướng dẫn nhóm nòng cốt</h4>
+                <p>Không bắt buộc mua đồng loạt toàn trường. Nhà trường có thể bắt đầu ngay từ 1 tổ chuyên môn trọng điểm theo số lượng thực tế kèm hướng dẫn trực tuyến cho Tổ trưởng.</p>
+              </article>
+
+              <article class="sup-cell sup-cell--dark sup-stagger sup-stagger-4" tabindex="0" data-cap="Tặng kèm bộ mẫu câu lệnh 4 việc, cẩm nang tiếng Việt dễ làm theo và Zalo OA hỗ trợ kỹ thuật cố định.">
+                <div class="sup-cell-top">
+                  <span class="sup-dark-badge">Đi kèm miễn phí cho giáo viên</span>
+                  <svg class="sup-cell-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/><path d="M8 7h8"/><path d="M8 11h6"/></svg>
+                </div>
+                <h4>Giáo viên mới dùng được ngay từ tuần đầu</h4>
+                <ul class="sup-dark-list">
+                  <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Bộ mẫu câu lệnh dùng ngay cho 4 việc hằng tuần.</span></li>
+                  <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Cẩm nang tiếng Việt từng bước cho cả thầy cô lớn tuổi.</span></li>
+                  <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Đầu mối kỹ thuật cố định qua Zalo OA suốt kỳ hạn.</span></li>
+                </ul>
+              </article>
+
+              <article class="sup-cell sup-cell--custom sup-stagger sup-stagger-5" tabindex="0" data-cap="Khảo sát và dựng mẫu thử bám sát giáo trình riêng, ma trận đề nội bộ trước khi nhà trường áp dụng.">
+                <div class="sup-custom-copy">
+                  <span class="support-badge support-badge--custom">Báo giá riêng theo yêu cầu</span>
+                  <h4>Chuẩn hóa bộ mẫu &amp; quy trình AI riêng theo khung giáo án của nhà trường</h4>
+                  <p>Phù hợp khi trường học hoặc trung tâm muốn xây dựng bộ mẫu bám đúng giáo trình riêng, ma trận đề hoặc biểu mẫu nhận xét nội bộ. STK Tech khảo sát và dựng mẫu thử để tổ bộ môn kiểm chứng trước khi áp dụng.</p>
+                </div>
+                <div class="sup-custom-action">
+                  <a class="btn btn--primary btn--sm js-prefill" href="#tu-van" data-note="Nhà trường cần tư vấn chuẩn hóa bộ mẫu & quy trình AI riêng theo khung giáo án nội bộ.">Trao đổi nhu cầu riêng <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M6 4.5h5.5V10"/></svg></a>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SECTION 4 — CHỌN ĐÚNG CÔNG CỤ THEO TỪNG CẤP HỌC & MÔ HÌNH ĐÀO TẠO
+         ====================================================================== -->
+    <section class="sec sec--white" id="chon-cong-cu">
+      <div class="container">
+        <div class="sec-head reveal">
+          <span class="sec-eyebrow">Gợi ý chọn đúng công cụ, không mua thừa tính năng</span>
+          <h2 class="sec-title">Cấp học và mô hình đào tạo nào nên dùng công cụ nào?</h2>
+          <p class="sec-desc">STK Tech không bán theo gói cứng cố định. Nhà trường chỉ cần chọn đúng các công cụ cần thiết và số lượng tài khoản thực tế để nhận báo giá VNĐ tương ứng.</p>
+        </div>
+
+        <div class="matrix-wrap reveal reveal-delay-1">
+          <table class="matrix-table">
+            <thead>
+              <tr>
+                <th>Cấp học / Đơn vị đào tạo</th>
+                <th>Đầu việc giáo viên cần hỗ trợ nhiều nhất</th>
+                <th class="is-hl">Nhóm công cụ gợi ý</th>
+                <th>Báo giá theo số lượng</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="matrix-criteria">Mầm non &amp; Tiểu học</td>
+                <td>Tạo tranh minh họa trực quan, phiếu bài tập nhiều màu sắc và trò chơi khởi động tiết học.</td>
+                <td class="is-hl"><span class="matrix-yes">Canva Pro, Gemini (tạo ảnh), Wordwall, Kahoot</span></td>
+                <td><a class="btn btn--outline btn--sm js-prefill" href="#tu-van" data-note="Trường Tiểu học / Mầm non cần báo giá tài khoản Canva Pro, Gemini, Wordwall, Kahoot theo số lượng giáo viên.">Nhận báo giá</a></td>
+              </tr>
+              <tr>
+                <td class="matrix-criteria">THCS &amp; THPT</td>
+                <td>Soạn kế hoạch bài dạy theo chương trình GDPT mới, nạp PDF sách giáo khoa trích dẫn nguồn, lập ma trận đề và dàn slide.</td>
+                <td class="is-hl"><span class="matrix-yes">Google AI (Gemini &amp; NotebookLM), ChatGPT, Gamma AI, Office 365</span></td>
+                <td><a class="btn btn--primary btn--sm js-prefill" href="#tu-van" data-note="Trường THCS / THPT cần báo giá tài khoản Google AI (Gemini/NotebookLM), ChatGPT, Gamma AI, Office 365 theo số lượng giáo viên.">Nhận báo giá</a></td>
+              </tr>
+              <tr>
+                <td class="matrix-criteria">Trung tâm Ngoại ngữ &amp; Kỹ năng</td>
+                <td>Tạo file nghe chuẩn phát âm, bộ thẻ từ vựng flashcard, giảng dạy trực tuyến và dựng video bài giảng.</td>
+                <td class="is-hl"><span class="matrix-yes">ElevenLabs, Quizlet, Kahoot, Canva Pro, Zoom, CapCut</span></td>
+                <td><a class="btn btn--outline btn--sm js-prefill" href="#tu-van" data-note="Trung tâm Ngoại ngữ / Đào tạo cần báo giá tài khoản ElevenLabs, Quizlet, Kahoot, Canva Pro, Zoom, CapCut theo số lượng giáo viên.">Nhận báo giá</a></td>
+              </tr>
+              <tr>
+                <td class="matrix-criteria">Cao đẳng, Đại học &amp; Nghiên cứu</td>
+                <td>Đọc và tóm tắt giáo trình học thuật dài, tổng hợp tài liệu chuyên ngành, quản lý kho học liệu bộ môn.</td>
+                <td class="is-hl"><span class="matrix-yes">Claude AI, NotebookLM, ChatGPT, Notion, Zoom</span></td>
+                <td><a class="btn btn--outline btn--sm js-prefill" href="#tu-van" data-note="Trường Cao đẳng / Đại học cần báo giá tài khoản Claude AI, NotebookLM, ChatGPT, Notion, Zoom theo số lượng giảng viên.">Nhận báo giá</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="compare-2 reveal reveal-delay-2">
+          <div class="compare-box compare-box--risk">
+            <h3>Rủi ro khi giáo viên dùng tài khoản chia sẻ trôi nổi</h3>
+            <ul>
+              <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#DC2626" stroke-width="2.2"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>Dùng chung nhiều người lạ dễ mất giáo án và lộ ngân hàng đề kiểm tra.</li>
+              <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#DC2626" stroke-width="2.2"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>Khóa tài khoản hoặc chạm giới hạn đúng giữa giờ giảng và mùa thi.</li>
+              <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#DC2626" stroke-width="2.2"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>Không có hợp đồng pháp nhân hay hóa đơn GTGT để kế toán quyết toán.</li>
+            </ul>
+          </div>
+          <div class="compare-box compare-box--stk">
+            <h3>Cấp tài khoản riêng cho trường qua STK Tech</h3>
+            <ul>
+              <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#60A5FA" stroke-width="2.2"><path d="M20 6 9 17l-5-5"/></svg>Cấp tài khoản riêng theo từng giáo viên (kích hoạt trên email giáo viên/trường hoặc cấp riêng tùy chính sách từng công cụ), không dùng chung người lạ.</li>
+              <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#60A5FA" stroke-width="2.2"><path d="M20 6 9 17l-5-5"/></svg>Có đội ngũ kỹ thuật hỗ trợ trong suốt thời hạn sử dụng, tặng kèm Bộ mẫu Prompt &amp; Cẩm nang tiếng Việt.</li>
+              <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#60A5FA" stroke-width="2.2"><path d="M20 6 9 17l-5-5"/></svg>Chuyển khoản VNĐ qua Công ty TNHH Công Nghệ STK, đầy đủ Báo giá dấu đỏ, Hợp đồng và Hóa đơn GTGT.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SECTION 5 — CHỨNG TỪ THẬT + STATS BAR NAVY XANH SÂU (BASE.VN)
+         ====================================================================== -->
+    <section class="sec sec--tint" id="chung-tu">
+      <div class="container">
+        <div class="sec-head reveal">
+          <span class="sec-eyebrow">Minh bạch hồ sơ cho Ban giám hiệu và Kế toán</span>
+          <h2 class="sec-title">Xem trước bộ chứng từ mẫu thật trước khi trình duyệt chi</h2>
+          <p class="sec-desc">Chứng từ giao dịch thực tế của Công ty TNHH Công Nghệ STK (MST 0319648130), đã che thông tin bảo mật khách hàng.</p>
+        </div>
+
+        <div class="docs-layout reveal reveal-delay-1">
+          <div class="docs-left">
+            <button class="doc-tab is-active" type="button" data-doc="quote">
+              <strong>1. Báo giá VNĐ có dấu pháp nhân</strong>
+              <span>Ghi rõ danh sách công cụ, số lượng tài khoản, kỳ hạn và đơn giá VNĐ.</span>
+            </button>
+            <button class="doc-tab" type="button" data-doc="contract">
+              <strong>2. Hợp đồng dịch vụ (đủ 3 trang)</strong>
+              <span>Quy định phạm vi cung cấp, kỳ hạn và ký xác nhận giữa hai pháp nhân.</span>
+            </button>
+            <button class="doc-tab" type="button" data-doc="invoice">
+              <strong>3. Hóa đơn GTGT điện tử</strong>
+              <span>Xuất đúng thông tin đơn vị mua hàng theo quy định từng hạng mục.</span>
+            </button>
+
+            <div class="entity-card">
+              <div class="entity-row">
+                <img class="entity-qr" src="assets/qr-masothue-stk.png" alt="QR tra cứu mã số thuế STK Tech">
+                <div class="entity-meta">
+                  <strong>CÔNG TY TNHH CÔNG NGHỆ STK</strong><br>
+                  MST: <strong>0319648130</strong><br>
+                  TK công ty: <strong>ACB 7796368</strong>
+                </div>
+              </div>
+              <div class="entity-btns">
+                <button class="mini-btn" type="button" id="copy-mst-btn">Copy MST</button>
+                <a class="mini-btn" href="assets/chung-tu-da-che.pdf" target="_blank" rel="noopener">Tải trọn bộ PDF</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="doc-stage">
+            <div class="doc-subtabs" id="doc-subtabs"></div>
+            <div class="doc-preview" id="doc-preview" role="button" tabindex="0" aria-label="Bấm phóng to ảnh chứng từ mẫu">
+              <img id="doc-img" src="assets/bao-gia-dich-vu-zoom-pro.webp" alt="Báo giá dịch vụ đóng dấu Công ty TNHH Công Nghệ STK">
+              <span class="doc-hint">Bấm vào ảnh để phóng to</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Base.vn Deep Navy Stats Bar -->
+        <div class="base-stats reveal" id="stk-stats" aria-label="Năng lực thực tế của STK Tech">
+          <div class="stats-orbit-bg" aria-hidden="true">
+            <span class="stats-ring stats-ring--1"></span>
+            <span class="stats-ring stats-ring--2"></span>
+            <span class="stats-sheen"></span>
+          </div>
+          <div class="base-stats-title">STK Tech<br>qua những con số</div>
+          <div class="base-stat"><strong data-count="7" data-prefix="+" data-suffix=" năm">+7 năm</strong><span>Kinh nghiệm công nghệ</span></div>
+          <div class="base-stat"><strong data-count="20" data-prefix="+" data-suffix="">+20</strong><span>Nhân sự đồng hành</span></div>
+          <div class="base-stat"><strong data-count="1000" data-prefix="+" data-suffix="" data-sep=".">+1.000</strong><span>Doanh nghiệp &amp; tổ chức</span></div>
+          <div class="base-stat"><strong data-count="200" data-prefix="" data-suffix="K+">200K+</strong><span>Khách hàng cá nhân</span></div>
+          <a class="btn btn--white btn--sm" href="#tu-van">
+            Nhận tư vấn
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SECTION 6 — QUY TRÌNH TRIỂN KHAI 4 BƯỚC (FIGMA 128:5173)
+         ====================================================================== -->
+    <section class="sec sec--white" id="quy-trinh">
+      <div class="container">
+        <div class="process-split">
+          <div class="reveal">
+            <span class="sec-eyebrow">Đội ngũ đồng hành thực tế</span>
+            <h2 class="sec-title">Triển khai 4 bước gọn nhẹ, không xáo trộn lịch giảng dạy</h2>
+            <p class="sec-desc">Đội ngũ kỹ thuật STK Tech đồng hành từ bước tư vấn công cụ, cấp tài khoản theo số lượng đến khi giáo viên thao tác thành thạo.</p>
+
+            <div class="office-img">
+              <img src="assets/intro-office.webp" alt="Văn phòng và đội ngũ STK Tech tại TP.HCM">
+            </div>
+
+            <div class="feedback-row" aria-label="Phản hồi thực tế từ khách hàng">
+              <button class="fb-btn js-lightbox" type="button" data-src="assets/phan-hoi-ho-tro-tan-tam-xu-ly-nhanh.webp" data-title="Phản hồi khách hàng — Hỗ trợ tận tâm, xử lý nhanh"><img src="assets/phan-hoi-ho-tro-tan-tam-xu-ly-nhanh.webp" alt="Phản hồi hỗ trợ tận tâm"></button>
+              <button class="fb-btn js-lightbox" type="button" data-src="assets/phan-hoi-tu-van-dung-nhu-cau.webp" data-title="Phản hồi khách hàng — Tư vấn đúng nhu cầu"><img src="assets/phan-hoi-tu-van-dung-nhu-cau.webp" alt="Phản hồi tư vấn đúng nhu cầu"></button>
+              <button class="fb-btn js-lightbox" type="button" data-src="assets/phan-hoi-tin-tuong-dong-hanh.webp" data-title="Phản hồi khách hàng — Tin tưởng đồng hành lâu dài"><img src="assets/phan-hoi-tin-tuong-dong-hanh.webp" alt="Phản hồi tin tưởng đồng hành"></button>
+            </div>
+          </div>
+
+          <div>
+            <div class="steps-caption reveal">Quy trình làm việc chuẩn cho Trường học &amp; Trung tâm</div>
+
+            <article class="step-card reveal reveal-delay-1">
+              <div class="step-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
+              <div><h3>1. Tiếp nhận nhu cầu &amp; chọn công cụ phù hợp</h3><p>Xác định cấp học, danh sách phần mềm và số lượng giáo viên cần sử dụng để tránh mua thừa tính năng.</p></div>
+            </article>
+            <div class="step-line" aria-hidden="true"></div>
+
+            <article class="step-card reveal reveal-delay-2">
+              <div class="step-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6"/></svg></div>
+              <div><h3>2. Gửi Báo giá VNĐ theo số lượng &amp; Hồ sơ mẫu</h3><p>Cung cấp bảng báo giá đóng dấu và bộ chứng từ mẫu để Ban giám hiệu cùng Kế toán xem duyệt.</p></div>
+            </article>
+            <div class="step-line" aria-hidden="true"></div>
+
+            <article class="step-card reveal reveal-delay-3">
+              <div class="step-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></div>
+              <div><h3>3. Cấp tài khoản riêng &amp; bàn giao Bộ Skill tiếng Việt</h3><p>Kích hoạt tài khoản cho từng giáo viên kèm tặng Bộ mẫu Prompt và Cẩm nang thao tác tiếng Việt.</p></div>
+            </article>
+            <div class="step-line" aria-hidden="true"></div>
+
+            <article class="step-card reveal reveal-delay-4">
+              <div class="step-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"/><path d="m9 12 2 2 4-4"/></svg></div>
+              <div><h3>4. Xuất hóa đơn GTGT &amp; hỗ trợ suốt kỳ hạn</h3><p>Hoàn tất hóa đơn điện tử, hỗ trợ kỹ thuật khi phát sinh và bổ sung thêm tài khoản khi trường mở rộng.</p></div>
+            </article>
+
+            <div class="process-foot reveal">
+              <span>Linh hoạt đặt mua từ vài tài khoản cho 1 tổ bộ môn đến toàn trường.</span>
+              <a class="btn btn--primary btn--sm" href="#tu-van">
+                Nhận báo giá theo số lượng
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SECTION 7 — FAQ ĐƯỜNG KẺ MẢNH + FORM TƯ VẤN B2B 4 Ô
+         ====================================================================== -->
+    <section class="sec sec--tint" id="faq">
+      <div class="container">
+        <div class="sec-head sec-head--center reveal">
+          <span class="sec-eyebrow">Giải đáp thẳng thắn</span>
+          <h2 class="sec-title">Câu hỏi thường gặp từ Giáo viên và Ban giám hiệu</h2>
+        </div>
+
+        <div class="faq-wrap reveal">
+          <article class="faq-row is-open">
+            <button class="faq-btn" type="button" aria-expanded="true"><span>Giáo viên lớn tuổi hoặc ít rành công nghệ có dùng được không?</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m6 9 6 6 6-6"/></svg></button>
+            <div class="faq-ans">Có. Ngoài tài khoản công cụ, giáo viên được bàn giao sẵn Bộ mẫu câu lệnh theo đầu việc và Cẩm nang thao tác tiếng Việt từng bước có ảnh chụp màn hình để làm theo được ngay mà không cần học kỹ thuật viết lệnh phức tạp.</div>
+          </article>
+          <article class="faq-row">
+            <button class="faq-btn" type="button" aria-expanded="false"><span>Dùng AI soạn giáo án có sợ sai kiến thức sách giáo khoa không?</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m6 9 6 6 6-6"/></svg></button>
+            <div class="faq-ans">Quy trình của STK Tech ưu tiên kết hợp NotebookLM (Google AI) cho phép giáo viên nạp trực tiếp file PDF Sách giáo khoa và tài liệu chuẩn của trường làm nguồn gốc. AI tổng hợp bám sát tài liệu đã nạp kèm trích dẫn vị trí trang để thầy cô kiểm chứng trước khi dạy.</div>
+          </article>
+          <article class="faq-row">
+            <button class="faq-btn" type="button" aria-expanded="false"><span>Tài khoản cấp cho giáo viên có dùng chung với người lạ bên ngoài không?</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m6 9 6 6 6-6"/></svg></button>
+            <div class="faq-ans">Không. STK Tech cấp tài khoản riêng cho từng giáo viên (kích hoạt trực tiếp trên email của giáo viên/trường hoặc cấp tài khoản riêng tùy chính sách từng công cụ), không dùng chung với người lạ bên ngoài nên giáo án và đề kiểm tra được giữ riêng tư, ổn định.</div>
+          </article>
+          <article class="faq-row">
+            <button class="faq-btn" type="button" aria-expanded="false"><span>Nhà trường có cần mua theo gói cố định không? Mua số lượng ít cho 1 tổ bộ môn trước được không?</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m6 9 6 6 6-6"/></svg></button>
+            <div class="faq-ans">Không bắt buộc mua theo gói cố định. Nhà trường hoặc trung tâm hoàn toàn có thể đặt mua đúng số lượng tài khoản cần dùng trước cho một nhóm giáo viên hoặc tổ bộ môn, sau đó đặt bổ sung thêm khi mở rộng cho toàn trường.</div>
+          </article>
+          <article class="faq-row">
+            <button class="faq-btn" type="button" aria-expanded="false"><span>STK Tech có xuất hóa đơn GTGT và ký hợp đồng pháp nhân không?</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m6 9 6 6 6-6"/></svg></button>
+            <div class="faq-ans">Có. Mọi giao dịch tổ chức thực hiện trực tiếp qua Công ty TNHH Công Nghệ STK (MST 0319648130), thanh toán chuyển khoản VNĐ kèm đầy đủ Báo giá đóng dấu, Hợp đồng dịch vụ, Biên bản bàn giao và Hóa đơn GTGT điện tử theo đúng quy định từng hạng mục.</div>
+          </article>
+          <article class="faq-row">
+            <button class="faq-btn" type="button" aria-expanded="false"><span>STK Tech cung cấp dịch vụ theo mô hình nào? Có phải đại lý chính thức của từng hãng không?</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m6 9 6 6 6-6"/></svg></button>
+            <div class="faq-ans">STK Tech là đơn vị cung ứng giải pháp công nghệ tại Việt Nam, hỗ trợ mua sắm tập trung, cấp tài khoản công cụ AI/phần mềm, tặng kèm Bộ mẫu Prompt và cẩm nang hướng dẫn tiếng Việt cùng trọn bộ hồ sơ thanh toán VNĐ và chứng từ. Cơ chế cấp quyền của từng công cụ được trao đổi minh bạch trước khi hai bên ký xác nhận.</div>
+          </article>
+        </div>
+
+        <div class="consult-box reveal" id="tu-van">
+          <div>
+            <span class="sec-eyebrow">Tư vấn riêng cho Trường học &amp; Trung tâm</span>
+            <h2 class="sec-title" style="font-size:30px;">Nhận báo giá tài khoản theo số lượng cho đơn vị</h2>
+            <p class="sec-desc" style="font-size:15px;">Để lại 4 thông tin ngắn gọn hoặc nhắn Zalo OA để nhận báo giá VNĐ theo số lượng thực tế, ví dụ Bộ Skill tặng kèm và bộ chứng từ mẫu.</p>
+
+            <div class="zalo-strip">
+              <img src="assets/qr-zalo-oa-stk.png" alt="Mã QR Zalo OA chính thức STK Tech">
+              <div>
+                <strong>Zalo OA STK Tech (0353 797 919)</strong>
+                <span>Tiếp nhận 08:00 – 23:00 mỗi ngày</span>
+                <a class="btn btn--outline btn--sm" href="https://zalo.me/2440805816125654143" target="_blank" rel="noopener noreferrer">Nhắn Zalo OA</a>
+              </div>
+            </div>
+
+            <ul class="direct-meta">
+              <li><strong>Email báo giá &amp; hồ sơ:</strong> <a href="mailto:contacts@stktech.ai">contacts@stktech.ai</a></li>
+              <li><strong>Văn phòng:</strong> 497/24/9G Phan Văn Trị, P. An Nhơn, TP.HCM</li>
+              <li><strong>Pháp nhân:</strong> Công ty TNHH Công Nghệ STK (MST 0319648130)</li>
+            </ul>
+          </div>
+
+          <div class="form-panel">
+            <h3>Gửi yêu cầu tư vấn nhanh</h3>
+            <form class="form-stack" id="b2b-edu-form" novalidate>
+              <div class="field">
+                <label for="f-name">Họ và tên</label>
+                <input id="f-name" name="name" type="text" placeholder="Ví dụ: Cô Nguyễn Thị Minh – Tổ trưởng chuyên môn">
+              </div>
+              <div class="field">
+                <label for="f-org">Tên trường học / Trung tâm</label>
+                <input id="f-org" name="org" type="text" placeholder="Ví dụ: Trường THCS / Trung tâm Anh ngữ...">
+              </div>
+              <div class="field">
+                <label for="f-phone">Số điện thoại / Zalo <span style="color:#DC2626;">*</span></label>
+                <input id="f-phone" name="phone" type="tel" required placeholder="Nhập số Zalo để nhận phương án &amp; chứng từ mẫu">
+              </div>
+              <div class="field">
+                <label for="f-note">Nhu cầu ngắn</label>
+                <textarea id="f-note" name="note" placeholder="Ví dụ: Cần báo giá 15 tài khoản Google AI (Gemini), Canva Pro và Kahoot cho giáo viên, có xuất hóa đơn VAT"></textarea>
+              </div>
+              <button class="btn btn--primary" type="submit" style="width:100%;">
+                Gửi yêu cầu tư vấn
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+              </button>
+            </form>
+            <p class="form-foot">Tiếp nhận và phản hồi trong khung giờ 08:00 – 23:00 mỗi ngày.</p>
+            <div class="form-ok" id="form-ok" role="status" aria-live="polite">
+              Đã ghi nhận yêu cầu tư vấn. Trên bản web chính thức, biểu mẫu sẽ gửi thẳng về hệ thống tiếp nhận B2B của STK Tech.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER LIVE CLONE TỪ https://stktech.ai/ -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-row-1">
+        <div class="footer-brand">
+          <img src="assets/logo-stk-tech-footer.webp" alt="STK Tech" width="805" height="219">
+          <p>Quản trị tài khoản số cho doanh nghiệp, đưa người dùng tiếp cận công nghệ một cách nhanh chóng, thuận tiện và an tâm khi sử dụng.</p>
+          <p><strong>Công ty TNHH Công Nghệ STK</strong> Giấy chứng nhận đăng ký doanh nghiệp: <strong>0319648130</strong> do Sở KH-ĐT TP.HCM cấp ngày 21 tháng 07 năm 2026. Website stktech.ai thuộc quyền sở hữu và phát triển của Công ty TNHH Công Nghệ STK.</p>
+        </div>
+        <div class="footer-cols-right">
+          <div class="footer-col">
+            <h3>Dịch vụ</h3>
+            <ul class="footer-plain-list">
+              <li>Dịch vụ CNTT Doanh nghiệp</li>
+              <li>Lập trình phần mềm</li>
+              <li>Hỗ trợ đăng ký kích hoạt phần mềm chính hãng</li>
+              <li>Dịch vụ thiết kế và SEO website</li>
+              <li>Quản trị dữ liệu cho doanh nghiệp</li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h3>Điều khoản của chúng tôi</h3>
+            <ul class="footer-link-list">
+              <li><a href="https://stktech.ai/huong-dan-mua-hang">Hướng dẫn mua hàng</a></li>
+              <li><a href="https://stktech.ai/chinh-sach-thanh-toan-giao-nhan">Chính sách thanh toán &amp; giao nhận</a></li>
+              <li><a href="https://stktech.ai/chinh-sach-tra-hang-hoan-tien">Chính sách trả hàng &amp; hoàn tiền</a></li>
+              <li><a href="https://stktech.ai/dieu-khoan-dich-vu">Điều khoản dịch vụ</a></li>
+              <li><a href="https://stktech.ai/chinh-sach-thanh-toan-vat">Chính sách thanh toán VAT</a></li>
+              <li><a href="https://stktech.ai/chinh-sach-bao-mat-du-lieu">Chính sách bảo mật dữ liệu</a></li>
+              <li><a href="https://stktech.ai/thong-tin-doanh-nghiep">Thông tin doanh nghiệp</a></li>
+              <li><a href="https://stktech.ai/tuyen-dung">Tuyển dụng</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-row-2">
+        <div class="footer-col">
+          <h3 style="font-weight:500;">Các kênh truyền thông</h3>
+          <div class="footer-social-list">
+            <a class="social-btn" href="https://www.facebook.com/contact.stktech/" target="_blank" rel="noopener noreferrer" aria-label="Facebook STK Tech"><img src="assets/social-facebook.svg" alt="Facebook"></a>
+            <a class="social-btn" href="https://www.youtube.com/@STKTech.ai-Giaiphapcongnghe" target="_blank" rel="noopener noreferrer" aria-label="YouTube STK Tech"><img src="assets/social-youtube.svg" alt="YouTube"></a>
+            <a class="social-btn" href="https://zalo.me/2440805816125654143" target="_blank" rel="noopener noreferrer" aria-label="Zalo OA STK Tech"><img src="assets/social-zalo.svg" alt="Zalo OA"></a>
+            <span class="social-btn" aria-label="Instagram"><img src="assets/social-instagram.svg" alt="Instagram"></span>
+            <span class="social-btn" aria-label="LinkedIn"><img src="assets/social-linkedin.svg" alt="LinkedIn"></span>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h3>Hỗ trợ qua các kênh</h3>
+          <ul class="footer-support-list">
+            <li>Văn phòng đại diện: 497/24/9G Phan Văn Trị, An Nhơn, TP. HCM</li>
+            <li>Hotline: <a href="tel:0353797919">0353.7979.19</a></li>
+            <li>Email hỗ trợ: <a href="mailto:contacts@stktech.ai">contacts@stktech.ai</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Chứng nhận website</h3>
+          <div class="footer-certs">
+            <a href="https://online.gov.vn/nen-tang/ac91c0fc-d6e4-4b04-8c9b-86068e378cdd" target="_blank" rel="noopener noreferrer" aria-label="Chứng nhận Bộ Công Thương"><img src="assets/logo-bocongthuong.svg" alt="Đã xác nhận Bộ Công Thương"></a>
+            <a href="https://www.dmca.com/compliance/stktech.ai" target="_blank" rel="noopener noreferrer" aria-label="Chứng nhận DMCA"><img src="assets/dmca-compliant-grayscale.png" alt="DMCA compliant image"></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lb-title">
+    <div class="lightbox-box">
+      <div class="lightbox-top">
+        <div class="lightbox-title" id="lb-title">Xem ảnh</div>
+        <button class="lightbox-close" id="lb-close" type="button" aria-label="Đóng">×</button>
+      </div>
+      <img class="lightbox-img" id="lb-img" src="" alt="">
+    </div>
+  </div>
+
+  <script>
+    // Header scroll & dropdown
+    const header = document.getElementById('site-header');
+    window.addEventListener('scroll', () => header.classList.toggle('is-scrolled', window.scrollY > 12), { passive: true });
+
+    const dd = document.getElementById('nav-services');
+    const ddBtn = dd.querySelector('.nav-dropdown-trigger');
+    ddBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const open = dd.classList.toggle('is-open');
+      ddBtn.setAttribute('aria-expanded', String(open));
+    });
+    document.addEventListener('click', (e) => {
+      if (!dd.contains(e.target)) { dd.classList.remove('is-open'); ddBtn.setAttribute('aria-expanded', 'false'); }
+    });
+
+    const mBtn = document.getElementById('mobile-menu-btn');
+    const mDrawer = document.getElementById('mobile-drawer');
+    mBtn.addEventListener('click', () => {
+      const open = mDrawer.classList.toggle('is-open');
+      mBtn.setAttribute('aria-expanded', String(open));
+    });
+    mDrawer.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+      mDrawer.classList.remove('is-open'); mBtn.setAttribute('aria-expanded', 'false');
+    }));
+
+    // Hero Smooth Horizontal 4-Slide Showcase (3.4s clean auto-slide, no horizontal progress bar)
+    (function () {
+      const track = document.getElementById('hero-slider-track');
+      if (!track) return;
+      const total = track.children.length;
+      const DURATION = 3400;
+      let cur = 0;
+      let timer = null;
+
+      function go(idx) {
+        cur = (idx + total) % total;
+        track.style.transform = `translate3d(-${cur * 25}%, 0, 0)`;
+        clearInterval(timer);
+        timer = setInterval(() => go(cur + 1), DURATION);
+      }
+
+      const prevBtn = document.getElementById('hero-prev-btn');
+      const nextBtn = document.getElementById('hero-next-btn');
+      if (prevBtn) prevBtn.addEventListener('click', () => go(cur - 1));
+      if (nextBtn) nextBtn.addEventListener('click', () => go(cur + 1));
+      go(0);
+    })();
+
+    // Section 2 — Clean 3-Column Showcase with Sliding Rail + Synced Track (4.2s auto-slide)
+    (function () {
+      const manusData = [
+        {
+          title: 'Soạn giáo án nhanh, rõ từng phần',
+          how: 'Nhập tên bài học và lớp đang dạy, chọn sẵn mẫu giáo án STK gửi kèm.',
+          points: [
+            'Tự chia sẵn <b>mở bài, nội dung chính và bài tập</b> theo đúng tiết học.',
+            'Gợi ý thêm <b>ví dụ gần gũi và câu hỏi thảo luận</b> cho học sinh trên lớp.',
+            'Sửa lại theo ý thầy cô rồi lưu ngay thành file <b>Word hoặc Google Docs</b>.'
+          ],
+          tools: [
+            { src: 'assets/logos/gemini.png', name: 'Gemini' },
+            { src: 'assets/logo-chatgpt.webp', name: 'ChatGPT' }
+          ]
+        },
+        {
+          title: 'Tóm tắt đúng sách giáo khoa',
+          how: 'Tải file PDF sách giáo khoa hoặc giáo trình của trường vào NotebookLM.',
+          points: [
+            'Tóm tắt ngắn gọn từng bài và <b>ghi rõ lấy từ trang nào</b> để dễ kiểm tra.',
+            'Chỉ trả lời theo file đã tải lên, <b>không tự bịa kiến thức ngoài sách</b>.',
+            'Xuất nhanh <b>file âm thanh đọc tóm tắt</b> gửi học sinh nghe ôn ở nhà.'
+          ],
+          tools: [
+            { src: 'assets/logos/notebooklm.png', name: 'NotebookLM' },
+            { src: 'assets/logos/notion.png', name: 'Notion' }
+          ]
+        },
+        {
+          title: 'Làm ảnh, Slide & Video bài giảng',
+          how: 'Dán nội dung bài dạy vào Gamma hoặc Canva Pro, AI tự xếp thành từng trang slide.',
+          points: [
+            'Tự chia tiêu đề, khung chữ, màu sắc <b>thành bộ slide đẹp không cần chỉnh tay</b>.',
+            'Tạo <b>hình ảnh minh họa rõ nét</b> cho bài học (bản đồ, thí nghiệm, lịch sử...).',
+            'Cắt ghép video ngắn và <b>chèn phụ đề, giọng đọc chuẩn</b> cho môn Ngoại ngữ.'
+          ],
+          tools: [
+            { src: 'assets/logos/canva.png', name: 'Canva Pro' },
+            { src: 'assets/logos/gamma.png', name: 'Gamma AI' },
+            { src: 'assets/logo-capcut.webp', name: 'CapCut' }
+          ]
+        },
+        {
+          title: 'Tạo đề kiểm tra & Trò chơi lớp học',
+          how: 'Chọn chủ đề bài kiểm tra và số câu hỏi từ dễ đến khó theo lớp đang dạy.',
+          points: [
+            'Tạo ngay <b>đề kiểm tra đủ câu hỏi kèm đáp án</b> và lời giải ngắn từng câu.',
+            'Trộn thành <b>nhiều đề khác nhau cùng độ khó</b> để tránh học sinh nhìn bài.',
+            'Đưa câu hỏi vào <b>Kahoot hoặc Wordwall</b> cho cả lớp thi ngay trên màn hình.'
+          ],
+          tools: [
+            { src: 'assets/logo-chatgpt.webp', name: 'ChatGPT' },
+            { src: 'assets/logos/kahoot.png', name: 'Kahoot' },
+            { src: 'assets/logos/wordwall.png', name: 'Wordwall' }
+          ]
+        }
+      ];
+
+      const checkSvg = '<span class="manus-check"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>';
+      const showcase = document.getElementById('manus-showcase');
+      const track = document.getElementById('manus-track');
+      const slides = Array.from(document.querySelectorAll('#manus-track .manus-slide'));
+      const leftInner = document.getElementById('m-left-inner');
+      const reelTrack = document.getElementById('manus-reel-track');
+      const tabs = Array.from(document.querySelectorAll('#manus-reel-track .manus-tab'));
+      if (!showcase || !track || !tabs.length) return;
+
+      const DURATION = 2400;
+      const ITEM_H = 52;
+      const VIEW_H = 224;
+      const CENTER_OFFSET = (VIEW_H - ITEM_H) / 2;
+      let cur = 0;
+      let autoTimer = null;
+      let swapTimer = null;
+      let hovered = false;
+
+      function rollReel(idx) {
+        if (!reelTrack) return;
+        const y = CENTER_OFFSET - idx * ITEM_H;
+        reelTrack.style.transform = `translate3d(0, ${y}px, 0)`;
+      }
+
+      function applyLeft(d) {
+        document.getElementById('m-title').textContent = d.title;
+        document.getElementById('m-how').textContent = d.how;
+        document.getElementById('m-tools').innerHTML = d.tools
+          .map(t => `<span class="manus-tool-chip"><img src="${t.src}" alt="${t.name}">${t.name}</span>`)
+          .join('');
+        document.getElementById('m-points').innerHTML = d.points
+          .map(p => `<li>${checkSvg}<span>${p}</span></li>`)
+          .join('');
+      }
+
+      function scheduleNext() {
+        clearInterval(autoTimer);
+        if (!hovered) autoTimer = setInterval(() => selectTab(cur + 1, true), DURATION);
+      }
+
+      function selectTab(idx, animate = true) {
+        cur = (idx + manusData.length) % manusData.length;
+        scheduleNext();
+
+        tabs.forEach((b, i) => {
+          const dist = Math.abs(i - cur);
+          b.classList.toggle('is-active', dist === 0);
+          b.classList.toggle('is-near', dist === 1);
+          b.setAttribute('aria-selected', String(dist === 0));
+        });
+        slides.forEach((s, i) => s.classList.toggle('is-active', i === cur));
+        rollReel(cur);
+        track.style.transform = `translate3d(-${cur * 25}%, 0, 0)`;
+
+        if (!animate || !leftInner) {
+          applyLeft(manusData[cur]);
+          return;
+        }
+        clearTimeout(swapTimer);
+        leftInner.classList.add('is-switching');
+        swapTimer = setTimeout(() => {
+          applyLeft(manusData[cur]);
+          requestAnimationFrame(() => leftInner.classList.remove('is-switching'));
+        }, 105);
+      }
+
+      tabs.forEach(btn => {
+        btn.addEventListener('click', () => {
+          selectTab(Number(btn.dataset.m), true);
+        });
+      });
+
+      showcase.addEventListener('mouseenter', () => { hovered = true; clearInterval(autoTimer); });
+      showcase.addEventListener('mouseleave', () => { hovered = false; scheduleNext(); });
+      selectTab(0, false);
+    })();
+
+    // Section 3 — Tab Switcher (3 thẻ chuẩn Trang Minh Bạch STK Tech)
+    (function initEduCatalogTabs() {
+      const tabs = Array.from(document.querySelectorAll('#cong-cu .hub-tab'));
+      const panels = Array.from(document.querySelectorAll('#cong-cu .edu-panel'));
+      if (!tabs.length || !panels.length) return;
+      tabs.forEach(btn => {
+        btn.addEventListener('click', () => {
+          const targetId = 'eduPanel-' + btn.dataset.panel;
+          tabs.forEach(b => {
+            const on = b === btn;
+            b.classList.toggle('is-active', on);
+            b.setAttribute('aria-selected', String(on));
+          });
+          panels.forEach(pn => pn.classList.toggle('is-active', pn.id === targetId));
+        });
+      });
+    })();
+
+
+
+    // Section 3B — Architectural Hairline Bento Matrix Synced Photo Caption (tĩnh tại, không tự nhảy, tôn trọng rv-active)
+    (function initSupportMatrixCaption() {
+      const matrix = document.getElementById('sup-matrix');
+      const capEl = document.getElementById('sup-photo-cap-text');
+      if (!matrix || !capEl) return;
+
+      const cells = Array.from(matrix.querySelectorAll('.sup-cell[data-cap]'));
+      let capTimer = null;
+      let currentCap = capEl.textContent.trim();
+
+      function updateCaption(nextCap) {
+        if (!nextCap || nextCap === currentCap) return;
+        currentCap = nextCap;
+        clearTimeout(capTimer);
+        capEl.classList.add('is-fading');
+        capTimer = setTimeout(() => {
+          capEl.textContent = nextCap;
+          capEl.classList.remove('is-fading');
+        }, 140);
+      }
+
+      cells.forEach((cell) => {
+        const handler = () => {
+          if (document.body.classList.contains('rv-active')) return;
+          updateCaption(cell.dataset.cap);
+        };
+        cell.addEventListener('mouseenter', handler);
+        cell.addEventListener('focusin', handler);
+      });
+    })();
+
+    // Prefill Form from Section 4 Table CTAs
+    document.querySelectorAll('.js-prefill').forEach(a => {
+      a.addEventListener('click', () => {
+        const note = document.getElementById('f-note');
+        if (note && a.dataset.note) note.value = a.dataset.note;
+      });
+    });
+
+    // Section 5 — Real Documents + Copy MST
+    const docsData = {
+      quote: [{ label: 'Báo giá VNĐ đóng dấu', src: 'assets/bao-gia-dich-vu-zoom-pro.webp', alt: 'Báo giá dịch vụ đóng dấu Công ty TNHH Công Nghệ STK' }],
+      contract: [
+        { label: 'Trang 1', src: 'assets/hop-dong-dich-vu-chatgpt-trang-1.webp', alt: 'Hợp đồng dịch vụ STK Tech trang 1' },
+        { label: 'Trang 2', src: 'assets/hop-dong-dich-vu-chatgpt-trang-2.webp', alt: 'Hợp đồng dịch vụ STK Tech trang 2' },
+        { label: 'Trang ký xác nhận', src: 'assets/hop-dong-dich-vu-chatgpt-trang-ky-xac-nhan.webp', alt: 'Hợp đồng dịch vụ STK Tech trang ký xác nhận' }
+      ],
+      invoice: [
+        { label: 'Hóa đơn Google AI', src: 'assets/hoa-don-gtgt-google-ai.webp', alt: 'Hóa đơn GTGT điện tử Google AI STK Tech' },
+        { label: 'Hóa đơn CapCut Pro', src: 'assets/hoa-don-gtgt-capcut-pro.webp', alt: 'Hóa đơn GTGT điện tử CapCut Pro STK Tech' }
+      ]
+    };
+    let activeDocSrc = docsData.quote[0].src;
+    let activeDocAlt = docsData.quote[0].alt;
+    function showDoc(key, idx = 0) {
+      const list = docsData[key];
+      const item = list[idx];
+      activeDocSrc = item.src; activeDocAlt = item.alt;
+      const img = document.getElementById('doc-img');
+      img.src = item.src; img.alt = item.alt;
+      const bar = document.getElementById('doc-subtabs');
+      bar.innerHTML = list.map((p, i) => `<button class="doc-subtab ${i === idx ? 'is-active' : ''}" type="button" data-i="${i}">${p.label}</button>`).join('');
+      bar.querySelectorAll('.doc-subtab').forEach(b => b.addEventListener('click', () => showDoc(key, Number(b.dataset.i))));
+    }
+    showDoc('quote', 0);
+    document.querySelectorAll('.doc-tab').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.doc-tab').forEach(b => b.classList.remove('is-active'));
+        btn.classList.add('is-active');
+        showDoc(btn.dataset.doc, 0);
+      });
+    });
+
+    document.getElementById('copy-mst-btn').addEventListener('click', async function () {
+      try {
+        await navigator.clipboard.writeText('0319648130');
+        this.textContent = 'Đã copy 0319648130';
+        setTimeout(() => { this.textContent = 'Copy MST'; }, 1800);
+      } catch { this.textContent = 'MST: 0319648130'; }
+    });
+
+    // Lightbox
+    const lb = document.getElementById('lightbox');
+    const lbImg = document.getElementById('lb-img');
+    const lbTitle = document.getElementById('lb-title');
+    function openLB(src, title) { lbImg.src = src; lbImg.alt = title; lbTitle.textContent = title; lb.classList.add('is-open'); }
+    function closeLB() { lb.classList.remove('is-open'); }
+    document.getElementById('doc-preview').addEventListener('click', () => openLB(activeDocSrc, activeDocAlt));
+    document.querySelectorAll('.js-lightbox').forEach(b => b.addEventListener('click', () => openLB(b.dataset.src, b.dataset.title)));
+    document.getElementById('lb-close').addEventListener('click', closeLB);
+    lb.addEventListener('click', e => { if (e.target === lb) closeLB(); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLB(); });
+
+    // FAQ
+    document.querySelectorAll('.faq-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const row = btn.closest('.faq-row');
+        const open = row.classList.toggle('is-open');
+        btn.setAttribute('aria-expanded', String(open));
+      });
+    });
+
+    // Form 4 fields
+    document.getElementById('b2b-edu-form').addEventListener('submit', e => {
+      e.preventDefault();
+      const phone = document.getElementById('f-phone');
+      if (!phone.value.trim()) { phone.focus(); phone.style.borderColor = '#DC2626'; return; }
+      phone.style.borderColor = '#CBD5E1';
+      document.getElementById('form-ok').classList.add('is-shown');
+    });
+
+    // Scroll Reveal & Stats Count-Up
+    (function () {
+      const revealEls = Array.from(document.querySelectorAll('.reveal'));
+      if ('IntersectionObserver' in window) {
+        document.documentElement.classList.add('js-reveal');
+        const markVisible = () => {
+          const vh = window.innerHeight || 900;
+          revealEls.forEach(el => {
+            if (!el.classList.contains('is-in') && el.getBoundingClientRect().top < vh + 40) {
+              el.classList.add('is-in');
+            }
+          });
+        };
+        markVisible();
+        const io = new IntersectionObserver((entries) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-in');
+              io.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.06, rootMargin: '0px 0px -30px 0px' });
+        revealEls.forEach(el => { if (!el.classList.contains('is-in')) io.observe(el); });
+      } else {
+        revealEls.forEach(el => el.classList.add('is-in'));
+      }
+
+      // Smooth count-up for Base.vn Deep Navy Stats Bar
+      const statsWrap = document.getElementById('stk-stats');
+      if (statsWrap && 'IntersectionObserver' in window) {
+        let counted = false;
+        const formatVal = (n, sep) => {
+          const s = String(Math.round(n));
+          return sep ? s.replace(/\B(?=(\d{3})+(?!\d))/g, sep) : s;
+        };
+        const runCounters = () => {
+          if (counted) return;
+          counted = true;
+          statsWrap.querySelectorAll('[data-count]').forEach(el => {
+            const target = Number(el.dataset.count);
+            const prefix = el.dataset.prefix || '';
+            const suffix = el.dataset.suffix || '';
+            const sep = el.dataset.sep || '';
+            const dur = 1100;
+            const t0 = performance.now();
+            const step = (now) => {
+              const p = Math.min((now - t0) / dur, 1);
+              const eased = 1 - Math.pow(1 - p, 3);
+              el.textContent = `${prefix}${formatVal(target * eased, sep)}${suffix}`;
+              if (p < 1) requestAnimationFrame(step);
+              else el.textContent = `${prefix}${formatVal(target, sep)}${suffix}`;
+            };
+            requestAnimationFrame(step);
+          });
+        };
+        const statsIO = new IntersectionObserver((entries) => {
+          if (entries.some(e => e.isIntersecting)) {
+            runCounters();
+            statsIO.disconnect();
+          }
+        }, { threshold: 0.35 });
+        statsIO.observe(statsWrap);
+      }
+    })();
+  </script>
+</body>
+</html>
