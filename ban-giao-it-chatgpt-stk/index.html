@@ -1,0 +1,496 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cổng Bàn Giao Source Kỹ Thuật (Bảo Mật)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #F4F6FA;
+      --surface: #FFFFFF;
+      --ink: #0F172A;
+      --body: #334155;
+      --muted: #475569;
+      --line: #E2E8F0;
+      --brand: #2557A7;
+      --brand-hover: #1D4485;
+      --brand-soft: #EEF4FF;
+      --green-bg: #ECFDF5;
+      --green-fg: #166534;
+      --amber-bg: #FEF3C7;
+      --amber-fg: #92400E;
+      --blue-bg: #DBEAFE;
+      --blue-fg: #1E40AF;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Be Vietnam Pro', system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      -webkit-font-smoothing: antialiased;
+    }
+    /* Lock Screen */
+    .lock-wrap {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+    .lock-card {
+      width: 100%;
+      max-width: 440px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 32px 28px;
+      box-shadow: 0 12px 32px -12px rgba(15, 23, 42, 0.10);
+    }
+    .lock-ic {
+      width: 44px; height: 44px; border-radius: 12px;
+      background: var(--brand-soft); color: var(--brand);
+      display: flex; align-items: center; justify-content: center;
+      margin-bottom: 16px;
+    }
+    .lock-card h1 { margin: 0 0 8px; font-size: 20px; font-weight: 800; letter-spacing: -0.02em; }
+    .lock-card p { margin: 0 0 20px; font-size: 13.8px; color: var(--muted); line-height: 1.55; }
+    .lock-input {
+      width: 100%; height: 44px; padding: 0 14px;
+      border: 1px solid #CBD5E1; border-radius: 10px;
+      font-family: 'JetBrains Mono', monospace; font-size: 13px; color: var(--ink);
+      outline: none;
+    }
+    .lock-input:focus { border-color: var(--brand); box-shadow: 0 0 0 3px var(--brand-soft); }
+    .lock-btn {
+      margin-top: 12px; width: 100%; height: 44px; border: 0; border-radius: 10px;
+      background: var(--brand); color: #FFFFFF; font-family: inherit;
+      font-size: 14px; font-weight: 700; cursor: pointer;
+    }
+    .lock-btn:hover { background: var(--brand-hover); }
+    .lock-err { margin-top: 10px; font-size: 13px; color: #B91C1C; display: none; }
+
+    /* Unlocked Portal */
+    .app { display: none; max-width: 1280px; margin: 0 auto; padding: 24px 20px 64px; }
+    .app.is-open { display: block; }
+    .topbar {
+      background: var(--surface); border: 1px solid var(--line); border-radius: 16px;
+      padding: 22px 24px; display: flex; flex-wrap: wrap; gap: 18px;
+      align-items: center; justify-content: space-between;
+      box-shadow: 0 4px 16px -8px rgba(15, 23, 42, 0.06);
+    }
+    .tb-title h1 { margin: 0 0 6px; font-size: 21px; font-weight: 800; letter-spacing: -0.02em; }
+    .tb-meta { display: flex; flex-wrap: wrap; gap: 8px 16px; font-size: 13px; color: var(--muted); }
+    .tb-meta strong { color: var(--ink); }
+    .tb-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .btn {
+      height: 40px; padding: 0 16px; border-radius: 999px; font-family: inherit;
+      font-size: 13.5px; font-weight: 700; cursor: pointer; text-decoration: none;
+      display: inline-flex; align-items: center; gap: 8px; border: 1px solid transparent;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+    .btn-primary { background: var(--brand); color: #FFFFFF; }
+    .btn-primary:hover { background: var(--brand-hover); }
+    .btn-outline { background: #FFFFFF; color: var(--ink); border-color: #CBD5E1; }
+    .btn-outline:hover { border-color: var(--brand); color: var(--brand); background: var(--brand-soft); }
+    .btn:disabled { opacity: 0.6; cursor: wait; }
+
+    .kpi-strip {
+      margin-top: 16px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px;
+    }
+    .kpi {
+      background: var(--surface); border: 1px solid var(--line); border-radius: 12px;
+      padding: 14px 16px;
+    }
+    .kpi-k { font-size: 12px; font-weight: 600; color: var(--muted); }
+    .kpi-v { font-size: 18px; font-weight: 800; color: var(--ink); margin-top: 4px; }
+    .kpi-s { font-size: 12px; color: var(--green-fg); margin-top: 2px; font-weight: 600; }
+
+    .tabs {
+      margin-top: 18px; display: flex; flex-wrap: wrap; gap: 8px;
+      border-bottom: 1px solid var(--line); padding-bottom: 12px;
+    }
+    .tab-btn {
+      height: 38px; padding: 0 16px; border-radius: 10px; border: 1px solid var(--line);
+      background: var(--surface); color: var(--body); font-family: inherit;
+      font-size: 13.5px; font-weight: 600; cursor: pointer;
+    }
+    .tab-btn.is-active {
+      background: var(--brand); color: #FFFFFF; border-color: var(--brand);
+    }
+
+    .panel { display: none; margin-top: 16px; }
+    .panel.is-active { display: block; }
+    .card {
+      background: var(--surface); border: 1px solid var(--line); border-radius: 14px;
+      padding: 20px 22px; margin-bottom: 16px;
+    }
+    .card-head {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+      gap: 12px; margin-bottom: 14px; padding-bottom: 12px; border-bottom: 1px solid var(--line);
+    }
+    .card-head h2 { margin: 0; font-size: 16.5px; font-weight: 800; }
+
+    .code-box {
+      background: #0F172A; color: #E2E8F0; border-radius: 12px;
+      padding: 16px; overflow: auto; max-height: 620px;
+      font-family: 'JetBrains Mono', monospace; font-size: 12.2px; line-height: 1.55;
+      white-space: pre;
+    }
+    .md-box {
+      background: #FAFBFC; border: 1px solid var(--line); border-radius: 12px;
+      padding: 18px 20px; overflow: auto; max-height: 620px;
+      font-size: 13.5px; line-height: 1.65; white-space: pre-wrap; color: var(--body);
+    }
+
+    .subtabs { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; }
+    .subtab {
+      height: 32px; padding: 0 12px; border-radius: 8px; border: 1px solid var(--line);
+      background: #F8FAFC; color: var(--body); font-family: inherit;
+      font-size: 12.5px; font-weight: 600; cursor: pointer;
+    }
+    .subtab.is-active { background: var(--brand-soft); color: var(--brand); border-color: #BFDBFE; }
+
+    .tbl-wrap { overflow: auto; max-height: 600px; border: 1px solid var(--line); border-radius: 10px; }
+    table { width: 100%; border-collapse: collapse; font-size: 12.8px; }
+    thead th {
+      position: sticky; top: 0; background: #1E3A8A; color: #FFFFFF;
+      text-align: left; padding: 10px 12px; font-weight: 700; white-space: nowrap;
+    }
+    tbody td {
+      padding: 9px 12px; border-bottom: 1px solid var(--line); vertical-align: top;
+      line-height: 1.5; color: var(--ink); max-width: 340px; word-break: break-word;
+    }
+    tbody tr:nth-child(even) { background: #F8FAFC; }
+    .pill {
+      display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 11.5px; font-weight: 700;
+    }
+    .pill-keep { background: var(--green-bg); color: var(--green-fg); }
+    .pill-auto { background: var(--amber-bg); color: var(--amber-fg); }
+    .pill-chg  { background: var(--blue-bg); color: var(--blue-fg); }
+
+    .asset-grid {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 10px;
+    }
+    .asset-item {
+      border: 1px solid var(--line); border-radius: 10px; padding: 11px 13px;
+      background: #FAFBFC; display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      font-size: 12.8px;
+    }
+    .asset-name { font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--ink); word-break: break-all; }
+    .asset-kb { font-size: 11.5px; color: var(--muted); white-space: nowrap; }
+
+    .toast {
+      position: fixed; bottom: 20px; right: 20px; background: #0F172A; color: #FFFFFF;
+      padding: 10px 16px; border-radius: 10px; font-size: 13px; font-weight: 600;
+      display: none; z-index: 99;
+    }
+    .toast.is-show { display: block; }
+    @media (max-width: 820px) {
+      .kpi-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+  </style>
+</head>
+<body>
+  <div class="lock-wrap" id="lockWrap">
+    <div class="lock-card">
+      <div class="lock-ic">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+      </div>
+      <h1>Cổng Bàn Giao Source Kỹ Thuật</h1>
+      <p>Toàn bộ mã nguồn, ảnh tài nguyên và bảng đặc tả được mã hóa đầu cuối AES-256-GCM. Vui lòng dùng đúng đường dẫn có mã mở khóa hoặc dán mã truy cập bên dưới.</p>
+      <input class="lock-input" id="keyInput" type="password" placeholder="Nhập mã truy cập (key)..." autocomplete="off" />
+      <button class="lock-btn" id="unlockBtn" type="button">Mở khóa Source Bàn Giao</button>
+      <div class="lock-err" id="lockErr">Mã truy cập không hợp lệ hoặc không thể giải mã dữ liệu.</div>
+    </div>
+  </div>
+
+  <main class="app" id="app">
+    <header class="topbar">
+      <div class="tb-title">
+        <h1 id="pTitle">—</h1>
+        <div class="tb-meta">
+          <span>Bản duyệt GitHub: <strong id="pCommit">—</strong></span>
+          <span>Ngày chốt: <strong id="pDate">—</strong></span>
+          <span>URL Production: <strong id="pTarget">—</strong></span>
+        </div>
+      </div>
+      <div class="tb-actions">
+        <button class="btn btn-primary" id="dlZipBtn" type="button">Tải trọn bộ Source (.zip, <span id="pZipMb">—</span> MB)</button>
+        <button class="btn btn-outline" id="dlXlsxBtn" type="button">Tải Excel 5 Tab (.xlsx)</button>
+        <a class="btn btn-outline" id="previewLink" href="#" target="_blank" rel="noopener">Mở giao diện duyệt ↗</a>
+      </div>
+    </header>
+
+    <section class="kpi-strip">
+      <div class="kpi"><div class="kpi-k">Source sạch Production</div><div class="kpi-v" id="kHtml">—</div><div class="kpi-s">0 review leaks, 0 findings</div></div>
+      <div class="kpi"><div class="kpi-k">Tài nguyên ảnh &amp; PDF</div><div class="kpi-v" id="kAssets">—</div><div class="kpi-s">Khớp MD5 100% bản duyệt</div></div>
+      <div class="kpi"><div class="kpi-k">Bảng đặc tả cho IT</div><div class="kpi-v">5 Tab Excel</div><div class="kpi-s">Đủ mã khối &amp; thẻ DIV</div></div>
+      <div class="kpi"><div class="kpi-k">Kiểm định trình duyệt</div><div class="kpi-v">100% PASS</div><div class="kpi-s">0 lỗi JS, 0 tràn ngang</div></div>
+    </section>
+
+    <nav class="tabs" id="mainTabs">
+      <button class="tab-btn is-active" data-tab="t-overview" type="button">1. Hướng dẫn &amp; Tải Source</button>
+      <button class="tab-btn" data-tab="t-excel" type="button">2. Bảng 5 Tab Section / DIV</button>
+      <button class="tab-btn" data-tab="t-code" type="button">3. Xem &amp; Copy Code index.html</button>
+      <button class="tab-btn" data-tab="t-brief" type="button">4. Brief Kỹ Thuật &amp; Content</button>
+      <button class="tab-btn" data-tab="t-assets" type="button">5. Danh mục 32 Assets</button>
+    </nav>
+
+    <section class="panel is-active" id="t-overview">
+      <div class="card">
+        <div class="card-head">
+          <h2>Hướng dẫn triển khai nhanh (README.md)</h2>
+          <button class="btn btn-outline" id="copyReadmeBtn" type="button">Copy README</button>
+        </div>
+        <div class="md-box" id="readmeBox"></div>
+      </div>
+    </section>
+
+    <section class="panel" id="t-excel">
+      <div class="card">
+        <div class="card-head">
+          <h2 id="excelSheetTitle">Bảng bàn giao 5 Tab cho IT</h2>
+          <button class="btn btn-outline" id="dlXlsxBtn2" type="button">Tải file Excel (.xlsx)</button>
+        </div>
+        <div class="subtabs" id="excelSubtabs"></div>
+        <div class="tbl-wrap" id="excelTableWrap"></div>
+      </div>
+    </section>
+
+    <section class="panel" id="t-code">
+      <div class="card">
+        <div class="card-head">
+          <h2>Source Production sạch — index.html</h2>
+          <div class="tb-actions">
+            <button class="btn btn-primary" id="copyHtmlBtn" type="button">Copy toàn bộ index.html</button>
+            <button class="btn btn-outline" id="dlHtmlBtn" type="button">Tải riêng index.html</button>
+          </div>
+        </div>
+        <div class="code-box" id="htmlCodeBox"></div>
+      </div>
+    </section>
+
+    <section class="panel" id="t-brief">
+      <div class="card">
+        <div class="card-head">
+          <h2>BRIEF-BAN-GIAO-DEV-CHATGPT.md</h2>
+          <button class="btn btn-outline" id="copyBriefBtn" type="button">Copy Brief</button>
+        </div>
+        <div class="md-box" id="briefBox"></div>
+      </div>
+      <div class="card">
+        <div class="card-head">
+          <h2>CONTENT-CHINH.md (Nội dung khóa cứng &amp; Bản đồ từ khóa SEO/GEO)</h2>
+          <button class="btn btn-outline" id="copyContentBtn" type="button">Copy Content</button>
+        </div>
+        <div class="md-box" id="contentBox"></div>
+      </div>
+    </section>
+
+    <section class="panel" id="t-assets">
+      <div class="card">
+        <div class="card-head">
+          <h2>Trọn bộ 32/32 file tài nguyên trong assets/ (đã đóng gói sẵn trong file ZIP)</h2>
+          <button class="btn btn-primary" id="dlZipBtn2" type="button">Tải ZIP chứa đủ 32 ảnh &amp; code</button>
+        </div>
+        <div class="asset-grid" id="assetGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <div class="toast" id="toast"></div>
+
+  <script>
+  (function(){
+    let ACTIVE_KEY = null;
+    let DATA = null;
+
+    const $ = (id) => document.getElementById(id);
+    const toast = (msg) => {
+      const el = $('toast');
+      el.textContent = msg;
+      el.classList.add('is-show');
+      clearTimeout(toast._t);
+      toast._t = setTimeout(() => el.classList.remove('is-show'), 2200);
+    };
+
+    function b64urlToBytes(str) {
+      let s = str.trim().replace(/-/g, '+').replace(/_/g, '/');
+      while (s.length % 4) s += '=';
+      const bin = atob(s);
+      const out = new Uint8Array(bin.length);
+      for (let i = 0; i < bin.length; i++) out[i] = bin.charCodeAt(i);
+      return out;
+    }
+
+    async function importKey(kStr) {
+      const raw = b64urlToBytes(kStr);
+      if (raw.length !== 32) throw new Error('Invalid key length');
+      return crypto.subtle.importKey('raw', raw, { name: 'AES-GCM' }, false, ['decrypt']);
+    }
+
+    async function decryptBuffer(cryptoKey, encBuf) {
+      const bytes = new Uint8Array(encBuf);
+      const iv = bytes.slice(0, 12);
+      const ct = bytes.slice(12);
+      return crypto.subtle.decrypt({ name: 'AES-GCM', iv }, cryptoKey, ct);
+    }
+
+    function downloadBlob(blob, filename) {
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url; a.download = filename;
+      document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 4000);
+    }
+
+    function escHtml(s) {
+      return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+    }
+
+    function renderExcelTab(idx) {
+      const sheet = DATA.excelSheets[idx];
+      if (!sheet) return;
+      $('excelSheetTitle').textContent = sheet.title;
+      document.querySelectorAll('#excelSubtabs .subtab').forEach((b, i) => b.classList.toggle('is-active', i === idx));
+      let html = '<table><thead><tr>' + sheet.headers.map(h => '<th>' + escHtml(h) + '</th>').join('') + '</tr></thead><tbody>';
+      for (const row of sheet.rows) {
+        html += '<tr>' + row.map((cell) => {
+          const v = String(cell || '');
+          let inner = escHtml(v).replace(/\n/g, '<br/>');
+          if (/Giữ nguyên|Dùng chung|Đã chốt|Đủ 32|Có sẵn|Khóa cứng/i.test(v) && v.length < 40) {
+            inner = '<span class="pill pill-keep">' + inner + '</span>';
+          } else if (/Tự ghép|Tự sinh|7 SP chính|Chờ triển khai|Chưa làm/i.test(v) && v.length < 40) {
+            inner = '<span class="pill pill-auto">' + inner + '</span>';
+          } else if (/Thay theo từng SP|Bắt buộc/i.test(v) && v.length < 45) {
+            inner = '<span class="pill pill-chg">' + inner + '</span>';
+          }
+          return '<td>' + inner + '</td>';
+        }).join('') + '</tr>';
+      }
+      html += '</tbody></table>';
+      $('excelTableWrap').innerHTML = html;
+    }
+
+    function renderPortal() {
+      const m = DATA.meta;
+      $('pTitle').textContent = m.project + ' — ' + m.pageTitle;
+      $('pCommit').textContent = 'commit ' + m.approvedCommit;
+      $('pDate').textContent = m.approvedDate;
+      $('pTarget').textContent = m.targetUrl;
+      $('pZipMb').textContent = m.zipSizeMb;
+      $('kHtml').textContent = 'index.html (' + m.htmlSizeKb + ' KB)';
+      $('kAssets').textContent = m.assetCount + '/' + m.assetCount + ' file';
+      $('previewLink').href = m.previewUrl;
+
+      $('readmeBox').textContent = DATA.readmeMd;
+      $('htmlCodeBox').textContent = DATA.indexHtml;
+      $('briefBox').textContent = DATA.briefMd;
+      $('contentBox').textContent = DATA.contentMd;
+
+      $('excelSubtabs').innerHTML = DATA.excelSheets.map((s, i) =>
+        '<button class="subtab' + (i === 0 ? ' is-active' : '') + '" data-xidx="' + i + '" type="button">' + escHtml(s.name) + '</button>'
+      ).join('');
+      $('excelSubtabs').addEventListener('click', (e) => {
+        const b = e.target.closest('[data-xidx]');
+        if (b) renderExcelTab(Number(b.getAttribute('data-xidx')));
+      });
+      renderExcelTab(0);
+
+      $('assetGrid').innerHTML = DATA.assets.map(a =>
+        '<div class="asset-item"><span class="asset-name">' + escHtml(a.path) + '</span><span class="asset-kb">' + a.kb + ' KB</span></div>'
+      ).join('');
+
+      $('lockWrap').style.display = 'none';
+      $('app').classList.add('is-open');
+    }
+
+    async function tryUnlock(kStr) {
+      $('lockErr').style.display = 'none';
+      try {
+        const ck = await importKey(kStr);
+        const resp = await fetch('portal-data.enc?v=' + Date.now(), { cache: 'no-store' });
+        if (!resp.ok) throw new Error('HTTP ' + resp.status);
+        const plain = await decryptBuffer(ck, await resp.arrayBuffer());
+        DATA = JSON.parse(new TextDecoder().decode(plain));
+        ACTIVE_KEY = ck;
+        renderPortal();
+      } catch (err) {
+        $('lockErr').style.display = 'block';
+      }
+    }
+
+    async function downloadDecryptedZip(btn) {
+      if (!ACTIVE_KEY || !DATA) return;
+      const old = btn.innerHTML;
+      btn.disabled = true;
+      btn.textContent = 'Đang giải mã gói Source...';
+      try {
+        const resp = await fetch('source-bundle.enc?v=' + Date.now(), { cache: 'no-store' });
+        if (!resp.ok) throw new Error('HTTP ' + resp.status);
+        const plain = await decryptBuffer(ACTIVE_KEY, await resp.arrayBuffer());
+        downloadBlob(new Blob([plain], { type: 'application/zip' }), DATA.meta.zipFileName);
+        toast('Đã tải gói Source sạch cho IT!');
+      } catch (e) {
+        toast('Lỗi giải mã file ZIP: ' + e.message);
+      } finally {
+        btn.disabled = false;
+        btn.innerHTML = old;
+      }
+    }
+
+    function downloadXlsx() {
+      if (!DATA) return;
+      const bin = atob(DATA.xlsxB64);
+      const bytes = new Uint8Array(bin.length);
+      for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+      downloadBlob(new Blob([bytes], { type: 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet' }), 'BAN-GIAO-TRIEU-CHATGPT-MASTER-V7.xlsx');
+      toast('Đã tải file Excel 5 Tab!');
+    }
+
+    $('mainTabs').addEventListener('click', (e) => {
+      const b = e.target.closest('.tab-btn');
+      if (!b) return;
+      const tid = b.getAttribute('data-tab');
+      document.querySelectorAll('#mainTabs .tab-btn').forEach(x => x.classList.toggle('is-active', x === b));
+      document.querySelectorAll('.panel').forEach(p => p.classList.toggle('is-active', p.id === tid));
+    });
+
+    $('dlZipBtn').addEventListener('click', () => downloadDecryptedZip($('dlZipBtn')));
+    $('dlZipBtn2').addEventListener('click', () => downloadDecryptedZip($('dlZipBtn2')));
+    $('dlXlsxBtn').addEventListener('click', downloadXlsx);
+    $('dlXlsxBtn2').addEventListener('click', downloadXlsx);
+    $('dlHtmlBtn').addEventListener('click', () => {
+      downloadBlob(new Blob([DATA.indexHtml], { type: 'text/html;charset=utf-8' }), 'index.html');
+      toast('Đã tải riêng index.html!');
+    });
+    const bindCopy = (btnId, getText, label) => {
+      $(btnId).addEventListener('click', async () => {
+        await navigator.clipboard.writeText(getText());
+        toast('Đã copy ' + label + '!');
+      });
+    };
+    bindCopy('copyHtmlBtn', () => DATA.indexHtml, 'toàn bộ index.html');
+    bindCopy('copyReadmeBtn', () => DATA.readmeMd, 'README.md');
+    bindCopy('copyBriefBtn', () => DATA.briefMd, 'BRIEF-BAN-GIAO-DEV-CHATGPT.md');
+    bindCopy('copyContentBtn', () => DATA.contentMd, 'CONTENT-CHINH.md');
+
+    $('unlockBtn').addEventListener('click', () => tryUnlock($('keyInput').value));
+    $('keyInput').addEventListener('keydown', (e) => { if (e.key === 'Enter') tryUnlock($('keyInput').value); });
+
+    // Auto-unlock from #k=...
+    const hash = location.hash || '';
+    const m = hash.match(/k=([A-Za-z0-9_-]+)/);
+    if (m) {
+      $('keyInput').value = m[1];
+      tryUnlock(m[1]);
+    }
+  })();
+  </script>
+</body>
+</html>
